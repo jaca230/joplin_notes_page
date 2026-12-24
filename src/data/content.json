@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-05-13T16:24:43.181396Z",
+  "generatedAt": "2026-12-24T19:18:38.353929Z",
   "workLogs": [
+    {
+      "fileName": "25_10_2026 - 31_10_2026.html",
+      "title": "25_10_2026 - 31_10_2026.html",
+      "url": "resources/work_logs/25_10_2026 - 31_10_2026.html",
+      "createdDate": "2026-10-25"
+    },
+    {
+      "fileName": "18_10_2026 - 24_10_2026.html",
+      "title": "18_10_2026 - 24_10_2026.html",
+      "url": "resources/work_logs/18_10_2026 - 24_10_2026.html",
+      "createdDate": "2026-10-18"
+    },
+    {
+      "fileName": "20_09_2026 - 26_09_2026.html",
+      "title": "20_09_2026 - 26_09_2026.html",
+      "url": "resources/work_logs/20_09_2026 - 26_09_2026.html",
+      "createdDate": "2026-09-20"
+    },
+    {
+      "fileName": "05_07_2026 - 11_07_2026.html",
+      "title": "05_07_2026 - 11_07_2026.html",
+      "url": "resources/work_logs/05_07_2026 - 11_07_2026.html",
+      "createdDate": "2026-07-05"
+    },
+    {
+      "fileName": "28_06_2026 - 04_07_2026.html",
+      "title": "28_06_2026 - 04_07_2026.html",
+      "url": "resources/work_logs/28_06_2026 - 04_07_2026.html",
+      "createdDate": "2026-06-28"
+    },
+    {
+      "fileName": "10_05_2026 - 16_05_2026.html",
+      "title": "10_05_2026 - 16_05_2026.html",
+      "url": "resources/work_logs/10_05_2026 - 16_05_2026.html",
+      "createdDate": "2026-05-10"
+    },
     {
       "fileName": "03_05_2026 - 09_05_2026.html",
       "title": "03_05_2026 - 09_05_2026.html",
@@ -466,6 +502,76 @@
   ],
   "presentations": [
     {
+      "fileName": "DAQ Progress Report 11_10_2026_2026-11-10_04-03-37.pdf",
+      "title": "DAQ Progress Report 11_10_2026",
+      "url": "resources/presentations/DAQ Progress Report 11_10_2026_2026-11-10_04-03-37.pdf",
+      "slides": 13,
+      "createdDate": "2026-11-10"
+    },
+    {
+      "fileName": "DAQ Progress Report 11_09_2026_2026-11-09_17-36-49.pdf",
+      "title": "DAQ Progress Report 11_09_2026",
+      "url": "resources/presentations/DAQ Progress Report 11_09_2026_2026-11-09_17-36-49.pdf",
+      "slides": 7,
+      "createdDate": "2026-11-09"
+    },
+    {
+      "fileName": "DAQ Progress Report 10_27_2026_2026-10-24_21-10-52.pdf",
+      "title": "DAQ Progress Report 10_27_2026",
+      "url": "resources/presentations/DAQ Progress Report 10_27_2026_2026-10-24_21-10-52.pdf",
+      "slides": 26,
+      "createdDate": "2026-10-24"
+    },
+    {
+      "fileName": "Simulation Progress Report 10_20_2026_2026-10-20_12-00-14.pdf",
+      "title": "Simulation Progress Report 10_20_2026",
+      "url": "resources/presentations/Simulation Progress Report 10_20_2026_2026-10-20_12-00-14.pdf",
+      "slides": 31,
+      "createdDate": "2026-10-20"
+    },
+    {
+      "fileName": "DAQ Progress Report 09_15_2026_2026-09-15_06-25-19.pdf",
+      "title": "DAQ Progress Report 09_15_2026",
+      "url": "resources/presentations/DAQ Progress Report 09_15_2026_2026-09-15_06-25-19.pdf",
+      "slides": 24,
+      "createdDate": "2026-09-15"
+    },
+    {
+      "fileName": "DAQ Progress Report 09_03_2026_2026-09-03_07-26-11.pdf",
+      "title": "DAQ Progress Report 09_03_2026",
+      "url": "resources/presentations/DAQ Progress Report 09_03_2026_2026-09-03_07-26-11.pdf",
+      "slides": 9,
+      "createdDate": "2026-09-03"
+    },
+    {
+      "fileName": "Simulation Progress Report 09_01_2026_2026-09-01_15-13-34.pdf",
+      "title": "Simulation Progress Report 09_01_2026",
+      "url": "resources/presentations/Simulation Progress Report 09_01_2026_2026-09-01_15-13-34.pdf",
+      "slides": 7,
+      "createdDate": "2026-09-01"
+    },
+    {
+      "fileName": "Simulation Progress Report 07_17_2026_2026-07-17_05-18-20.pdf",
+      "title": "Simulation Progress Report 07_17_2026",
+      "url": "resources/presentations/Simulation Progress Report 07_17_2026_2026-07-17_05-18-20.pdf",
+      "slides": 7,
+      "createdDate": "2026-07-17"
+    },
+    {
+      "fileName": "UKY Group Report 06_16_2026_2026-06-10_16-46-49.pdf",
+      "title": "UKY Group Report 06_16_2026",
+      "url": "resources/presentations/UKY Group Report 06_16_2026_2026-06-10_16-46-49.pdf",
+      "slides": 55,
+      "createdDate": "2026-06-10"
+    },
+    {
+      "fileName": "Simulation Progress Report 06_02_2026_2026-06-02_05-09-20.pdf",
+      "title": "Simulation Progress Report 06_02_2026",
+      "url": "resources/presentations/Simulation Progress Report 06_02_2026_2026-06-02_05-09-20.pdf",
+      "slides": 12,
+      "createdDate": "2026-06-02"
+    },
+    {
       "fileName": "DAQ Progress Report 04_14_2026_2026-04-14_12-52-53.pdf",
       "title": "DAQ Progress Report 04_14_2026",
       "url": "resources/presentations/DAQ Progress Report 04_14_2026_2026-04-14_12-52-53.pdf",
@@ -553,7 +659,7 @@
       "fileName": "Making the ML Reconstruction Pipeline Scale_2026-01-04_15-34-36.pdf",
       "title": "Making the ML Reconstruction Pipeline Scale",
       "url": "resources/presentations/Making the ML Reconstruction Pipeline Scale_2026-01-04_15-34-36.pdf",
-      "slides": 29,
+      "slides": 31,
       "createdDate": "2026-01-04"
     },
     {

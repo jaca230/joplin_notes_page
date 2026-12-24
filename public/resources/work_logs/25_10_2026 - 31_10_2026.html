@@ -1,0 +1,1467 @@
+
+				<!DOCTYPE html>
+				<html>
+					<head>
+						<meta charset="UTF-8">
+						<meta name="viewport" content="width=device-width, initial-scale=1" />
+						<link rel="stylesheet" href="pluginAssets/jsdraw__markdownIt_editDrawingButton/markdownIt.css"><script type="application/javascript" src="pluginAssets/jsdraw__markdownIt_editDrawingButton/markdownIt-content.js"></script><link rel="stylesheet" href="pluginAssets/highlight.js/atom-one-light.css">
+						<title>25/10/2026- 31/10/2026</title>
+					</head>
+					<body>
+						<div class="exported-note"><div class="exported-note-title">25/10/2026- 31/10/2026</div>
+
+<style>
+		/* https://necolas.github.io/normalize.css/ */
+		html{line-height:1.15;-ms-text-size-adjust:100%;-webkit-text-size-adjust:100%}body{margin:0}
+		article,aside,footer,header,nav,section{display:block}h1{font-size:2em;margin:.67em 0}hr{box-sizing:content-box;height:0;overflow:visible}
+		pre{font-family:monospace,monospace;font-size:1em}a{background-color:transparent;-webkit-text-decoration-skip:objects}
+		b,strong{font-weight:bolder}small{font-size:80%}img{border-style:none}
+
+		body {
+			font-size: 15px;
+			color: #32373F;
+			word-wrap: break-word;
+			line-height: 1.6em;
+			background-color: #ffffff;
+			font-family: 'Avenir Next', 'Avenir', 'Arial', sans-serif;
+			padding-bottom: 0px;
+			padding-top: 0px;
+		}
+		kbd {
+			border: 1px solid rgb(220, 220, 220);
+			box-shadow: inset 0 -1px 0 rgb(220, 220, 220);
+			padding: 2px 4px;
+			border-radius: 3px;
+			background-color: rgb(243, 243, 243);
+		}
+
+		:root {
+			--scrollbar-size: 7px;
+		}
+
+		::-webkit-scrollbar {
+			width: var(--scrollbar-size);
+			height: var(--scrollbar-size);
+		}
+		::-webkit-scrollbar-thumb {
+			border-radius: calc(var(--scrollbar-size) / 2);
+		}
+		::-webkit-scrollbar-corner {
+			background: none;
+		}
+		::-webkit-scrollbar-track {
+			border: none;
+		}
+		::-webkit-scrollbar-thumb {
+			background: rgba(50, 55, 63, 0.54); 
+		}
+		::-webkit-scrollbar-track:hover {
+			background: rgba(0, 0, 0, 0.1); 
+		}
+		::-webkit-scrollbar-thumb:hover {
+			background: rgba(50, 55, 63, 0.63); 
+		}
+
+		
+
+		/* Remove top padding and margin from first child so that top of rendered text is aligned to top of text editor text */
+
+		#rendered-md > h1:first-child,
+		#rendered-md > h2:first-child,
+		#rendered-md > h3:first-child,
+		#rendered-md > h4:first-child,
+		#rendered-md > ul:first-child,
+		#rendered-md > ol:first-child,
+		#rendered-md > table:first-child,
+		#rendered-md > blockquote:first-child,
+		#rendered-md > img:first-child,
+		#rendered-md > p:first-child {
+			margin-top: 0;
+			padding-top: 0;
+		}
+		
+		p, h1, h2, h3, h4, h5, h6, ul, table {
+			margin-top: .6em;
+			margin-bottom: 1.35em;
+
+			/*
+				Adds support for RTL text in the note body. It automatically detects the direction using the content.
+				Issue: https://github.com/laurent22/joplin/issues/3991
+			*/
+			unicode-bidi: plaintext;
+		}
+
+		h1, h2, h3, h4, h5, h6, ul, table {
+			margin-bottom: 0.65em;
+		}
+
+		h1, h2, h3, h4, h5, h6 {
+			line-height: 1.5em;
+		}
+		h1 {
+			font-size: 1.5em;
+			font-weight: bold;
+			border-bottom: 1px solid #dddddd;
+			padding-bottom: .3em;
+		}
+		h2 {
+			font-size: 1.3em;
+			font-weight: bold;
+			padding-bottom: .1em; */
+		}
+		h3 {
+			font-size: 1.1em;
+			font-weight: bold;
+		}
+		h4, h5, h6 {
+			font-size: 1em;
+			font-weight: bold;
+		}
+
+		.exported-note-title {
+			font-size: 2em;
+			font-weight: bold;
+			margin-bottom: 0.8em;
+			line-height: 1.5em;
+			padding-bottom: .35em;
+			border-bottom: 1px solid #dddddd;
+		}
+
+		a {
+			color: #155BDA;
+		}
+		ul, ol {
+			padding-left: 0;
+			margin-left: 1.7em;
+		}
+		li {
+			margin-bottom: .4em;
+		}
+		li p {
+			margin-top: 0.2em;
+			margin-bottom: 0;
+		}
+
+		dt {
+			font-weight: bold;
+			margin-bottom: 0.25em;
+		}
+
+		dd {
+			margin-inline-start: 2.5em;
+			margin-bottom: 0.5em;
+		}
+
+		.resource-icon {
+			display: inline-block;
+			position: relative;
+			top: 0.3em;
+			text-decoration: none;
+			width: 1.2em;
+			height: 1.4em;
+			margin-right: 0.4em;
+			background-color:  #155BDA;
+		}
+    /* These icons are obtained from the wonderful ForkAwesome project by copying the src svgs 
+     * into the css classes below.
+     * svgs are obtained from https://github.com/ForkAwesome/Fork-Awesome/tree/master/src/icons/svg
+     * instead of the svg width, height property you must use a viewbox here, 0 0 1536 1792 is typically the actual size of the icon
+     * each line begins with the pre-amble -webkit-mask: url("data:image/svg+xml;utf8,
+     * and of course finishes with ");
+     * to prevent artifacts it is also necessary to include -webkit-mask-repeat: no-repeat;
+     * on the following line
+     * */
+		.fa-joplin {
+			/* Awesome Font file */
+			-webkit-mask: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1536 1792' xmlns='http://www.w3.org/2000/svg'><path d='M373.834 128C168.227 128 0 296.223 0 501.834v788.336C0 1495.778 168.227 1664 373.834 1664h788.336c205.608 0 373.83-168.222 373.83-373.83V501.834C1536 296.224 1367.778 128 1162.17 128zm397.222 205.431h417.424a7.132 7.132 0 0 1 7.132 7.133v132.552c0 4.461-3.619 8.073-8.077 8.073h-57.23c-24.168 0-43.768 19.338-44.284 43.374v2.377h-.017v136.191h-.053l-.466 509.375c-5.02 77.667-39.222 149.056-96.324 201.046-60.28 54.834-141.948 85.017-229.962 85.017-12.45 0-25.208-.61-37.907-1.785-92.157-8.682-181.494-48.601-251.662-112.438-71.99-65.517-117.147-150.03-127.164-238-11.226-98.763 23.42-192.783 95.045-257.937 81.99-74.637 198.185-101.768 316.613-75.704 5.574 1.227 9.55 6.282 9.55 11.997v199.52c-.199 2.625-1.481 6.599-8.183 2.896-.663-.365-1.194-.511-1.653-.531-21.987-10.587-45.159-17.57-68.559-19.916-.38-.04-.757-.124-1.138-.163-.537-.048-1.034-.033-1.556-.075-4.13-.354-8.183-.517-12.203-.58-.87-.011-1.771-.127-2.641-.127-.486 0-.951.05-1.437.057-1.464.011-2.886.115-4.33.163-2.76.102-5.497.211-8.182.448-.273.024-.547.07-.835.097-25.509 2.4-47.864 11.104-65.012 25.47-.954.802-1.974 1.53-2.9 2.36a1.34 1.34 0 0 1-.168.146c-23.96 21.8-34.881 53.872-30.726 90.316 4.62 40.737 26.94 81.156 62.841 113.823 35.908 32.67 80.335 52.977 125.113 57.186 35.118 3.36 66.547-3.919 89.899-20.461a97.255 97.255 0 0 0 9.365-7.501c2.925-2.661 5.569-5.5 8.086-8.416.3-.348.672-.673.975-1.024 8.253-9.864 14.222-21.067 17.996-33.148.639-2.034 1.051-4.148 1.564-6.227.381-1.563.81-3.106 1.112-4.693.555-2.784.923-5.632 1.253-8.49.086-.709.183-1.414.237-2.128.492-4.893.693-9.858.55-14.91h.013V521.623c-2.01-22.626-20.78-40.434-43.928-40.434h-57.23a8.071 8.071 0 0 1-8.077-8.073V340.564a7.132 7.132 0 0 1 7.136-7.133z'/></svg>");
+		}
+		.fa-file-image {
+			-webkit-mask: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1536 1792' xmlns='http://www.w3.org/2000/svg'><path d='M1468 380c37 37 68 111 68 164v1152c0 53-43 96-96 96H96c-53 0-96-43-96-96V96C0 43 43 0 96 0h896c53 0 127 31 164 68zm-444-244v376h376c-6-17-15-34-22-41l-313-313c-7-7-24-16-41-22zm384 1528V640H992c-53 0-96-43-96-96V128H128v1536h1280zm-128-448v320H256v-192l192-192 128 128 384-384zm-832-192c-106 0-192-86-192-192s86-192 192-192 192 86 192 192-86 192-192 192z'/></svg>");
+      -webkit-mask-repeat: no-repeat;
+		}
+		.fa-file-pdf {
+			-webkit-mask: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1536 1792' xmlns='http://www.w3.org/2000/svg'><path d='M1468 380c37 37 68 111 68 164v1152c0 53-43 96-96 96H96c-53 0-96-43-96-96V96C0 43 43 0 96 0h896c53 0 127 31 164 68zm-444-244v376h376c-6-17-15-34-22-41l-313-313c-7-7-24-16-41-22zm384 1528V640H992c-53 0-96-43-96-96V128H128v1536h1280zm-514-593c25 20 53 38 84 56 42-5 81-7 117-7 67 0 152 8 177 49 7 10 13 28 2 52-1 1-2 3-3 4v1c-3 18-18 38-71 38-64 0-161-29-245-73-139 15-285 46-392 83-103 176-182 262-242 262-10 0-19-2-28-7l-24-12c-3-1-4-3-6-5-5-5-9-16-6-36 10-46 64-123 188-188 8-5 18-2 23 6 1 1 2 3 2 4 31-51 67-116 107-197 45-90 80-178 104-262-32-109-42-221-24-287 7-25 22-40 42-40h22c15 0 27 5 35 15 12 14 15 36 9 68-1 3-2 6-4 8 1 3 1 5 1 8v30c-1 63-2 123-14 192 35 105 87 190 146 238zm-576 411c30-14 73-57 137-158-75 58-122 124-137 158zm398-920c-10 28-10 76-2 132 3-16 5-31 7-44 2-17 5-31 7-43 1-3 2-5 4-8-1-1-1-3-2-5-1-18-7-29-13-36 0 2-1 3-1 4zm-124 661c88-35 186-63 284-81-10-8-20-15-29-23-49-43-93-103-127-176-19 61-47 126-83 197-15 28-30 56-45 83zm646-16c-5-5-31-24-140-24 49 18 94 28 124 28 9 0 14 0 18-1 0-1-1-2-2-3z'/></svg>");
+      -webkit-mask-repeat: no-repeat;
+		}
+		.fa-file-word {
+			-webkit-mask: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1536 1792' xmlns='http://www.w3.org/2000/svg'><path d='M1468 380c37 37 68 111 68 164v1152c0 53-43 96-96 96H96c-53 0-96-43-96-96V96C0 43 43 0 96 0h896c53 0 127 31 164 68zm-444-244v376h376c-6-17-15-34-22-41l-313-313c-7-7-24-16-41-22zm384 1528V640H992c-53 0-96-43-96-96V128H128v1536h1280zM233 768v107h70l164 661h159l128-485c5-15 8-30 10-46 1-8 2-16 2-24h4l3 24c3 14 4 30 9 46l128 485h159l164-661h70V768h-300v107h90l-99 438c-4 16-6 33-7 46l-2 21h-4c0-6-2-14-3-21-3-13-5-30-9-46L825 768H711l-144 545c-4 16-5 33-8 46l-4 21h-4l-2-21c-1-13-3-30-7-46l-99-438h90V768H233z'/></svg>");
+      -webkit-mask-repeat: no-repeat;
+		}
+		.fa-file-powerpoint {
+			-webkit-mask: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1536 1792' xmlns='http://www.w3.org/2000/svg'><path d='M1468 380c37 37 68 111 68 164v1152c0 53-43 96-96 96H96c-53 0-96-43-96-96V96C0 43 43 0 96 0h896c53 0 127 31 164 68zm-444-244v376h376c-6-17-15-34-22-41l-313-313c-7-7-24-16-41-22zm384 1528V640H992c-53 0-96-43-96-96V128H128v1536h1280zm-992-234v106h327v-106h-93v-167h137c43 0 82-2 118-15 90-31 146-124 146-233s-54-193-137-228c-38-15-84-19-130-19H416v107h92v555h-92zm353-280H650V882h120c35 0 62 6 83 18 36 21 56 62 56 115 0 56-20 99-62 120-21 10-47 15-78 15z'/></svg>");
+      -webkit-mask-repeat: no-repeat;
+		}
+		.fa-file-excel {
+			-webkit-mask: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1536 1792' xmlns='http://www.w3.org/2000/svg'><path d='M1468 380c37 37 68 111 68 164v1152c0 53-43 96-96 96H96c-53 0-96-43-96-96V96C0 43 43 0 96 0h896c53 0 127 31 164 68zm-444-244v376h376c-6-17-15-34-22-41l-313-313c-7-7-24-16-41-22zm384 1528V640H992c-53 0-96-43-96-96V128H128v1536h1280zm-979-234v106h281v-106h-75l103-161c12-19 18-34 21-34h2c1 4 3 7 5 10 4 8 10 14 17 24l107 161h-76v106h291v-106h-68l-192-273 195-282h67V768H828v107h74l-103 159c-12 19-21 34-21 33h-2c-1-4-3-7-5-10-4-7-9-14-17-23L648 875h76V768H434v107h68l189 272-194 283h-68z'/></svg>");
+      -webkit-mask-repeat: no-repeat;
+		}
+		.fa-file-audio {
+			-webkit-mask: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1536 1792' xmlns='http://www.w3.org/2000/svg'><path d='M1468 380c37 37 68 111 68 164v1152c0 53-43 96-96 96H96c-53 0-96-43-96-96V96C0 43 43 0 96 0h896c53 0 127 31 164 68zm-444-244v376h376c-6-17-15-34-22-41l-313-313c-7-7-24-16-41-22zm384 1528V640H992c-53 0-96-43-96-96V128H128v1536h1280zM620 850c12 5 20 17 20 30v544c0 13-8 25-20 30-4 1-8 2-12 2-8 0-16-3-23-9l-166-167H288c-18 0-32-14-32-32v-192c0-18 14-32 32-32h131l166-167c10-9 23-12 35-7zm417 689c19 0 37-8 50-24 83-102 129-231 129-363s-46-261-129-363c-22-28-63-32-90-10-28 23-32 63-9 91 65 80 100 178 100 282s-35 202-100 282c-23 28-19 68 9 90 12 10 26 15 40 15zm-211-148c17 0 34-7 47-20 56-60 87-137 87-219s-31-159-87-219c-24-26-65-27-91-3-25 24-27 65-2 91 33 36 52 82 52 131s-19 95-52 131c-25 26-23 67 2 91 13 11 29 17 44 17z'/></svg>");
+      -webkit-mask-repeat: no-repeat;
+		}
+		.fa-file-video {
+			-webkit-mask: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1536 1792' xmlns='http://www.w3.org/2000/svg'><path d='M1468 380c37 37 68 111 68 164v1152c0 53-43 96-96 96H96c-53 0-96-43-96-96V96C0 43 43 0 96 0h896c53 0 127 31 164 68zm-444-244v376h376c-6-17-15-34-22-41l-313-313c-7-7-24-16-41-22zm384 1528V640H992c-53 0-96-43-96-96V128H128v1536h1280zM768 768c70 0 128 58 128 128v384c0 70-58 128-128 128H384c-70 0-128-58-128-128V896c0-70 58-128 128-128h384zm492 2c12 5 20 17 20 30v576c0 13-8 25-20 30-4 1-8 2-12 2-8 0-17-3-23-9l-265-266v-90l265-266c6-6 15-9 23-9 4 0 8 1 12 2z'/></svg>");
+      -webkit-mask-repeat: no-repeat;
+		}
+		.fa-file-archive {
+			-webkit-mask: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1536 1792' xmlns='http://www.w3.org/2000/svg'><path d='M640 384V256H512v128h128zm128 128V384H640v128h128zM640 640V512H512v128h128zm128 128V640H640v128h128zm700-388c37 37 68 111 68 164v1152c0 53-43 96-96 96H96c-53 0-96-43-96-96V96C0 43 43 0 96 0h896c53 0 127 31 164 68zm-444-244v376h376c-6-17-15-34-22-41l-313-313c-7-7-24-16-41-22zm384 1528V640H992c-53 0-96-43-96-96V128H768v128H640V128H128v1536h1280zM781 943c85 287 107 349 107 349 5 17 8 34 8 52 0 111-108 192-256 192s-256-81-256-192c0-18 3-35 8-52 0 0 21-62 120-396V768h128v128h79c29 0 54 19 62 47zm-141 465c71 0 128-29 128-64s-57-64-128-64-128 29-128 64 57 64 128 64z'/></svg>");
+      -webkit-mask-repeat: no-repeat;
+		}
+		.fa-file-code {
+			-webkit-mask: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1536 1792' xmlns='http://www.w3.org/2000/svg'><path d='M1468 380c37 37 68 111 68 164v1152c0 53-43 96-96 96H96c-53 0-96-43-96-96V96C0 43 43 0 96 0h896c53 0 127 31 164 68zm-444-244v376h376c-6-17-15-34-22-41l-313-313c-7-7-24-16-41-22zm384 1528V640H992c-53 0-96-43-96-96V128H128v1536h1280zM480 768c11-14 31-17 45-6l51 38c14 11 17 31 6 45l-182 243 182 243c11 14 8 34-6 45l-51 38c-14 11-34 8-45-6l-226-301c-8-11-8-27 0-38zm802 301c8 11 8 27 0 38l-226 301c-11 14-31 17-45 6l-51-38c-14-11-17-31-6-45l182-243-182-243c-11-14-8-34 6-45l51-38c14-11 34-8 45 6zm-620 461c-18-3-29-20-26-37l138-831c3-18 20-29 37-26l63 10c18 3 29 20 26 37l-138 831c-3 18-20 29-37 26z'/></svg>");
+      -webkit-mask-repeat: no-repeat;
+		}
+		.fa-file-alt, .fa-file-csv {
+      /* fork-awesome doesn't have csv so we use the text icon */
+			-webkit-mask: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1536 1792' xmlns='http://www.w3.org/2000/svg'><path d='M1468 380c37 37 68 111 68 164v1152c0 53-43 96-96 96H96c-53 0-96-43-96-96V96C0 43 43 0 96 0h896c53 0 127 31 164 68zm-444-244v376h376c-6-17-15-34-22-41l-313-313c-7-7-24-16-41-22zm384 1528V640H992c-53 0-96-43-96-96V128H128v1536h1280zM384 800c0-18 14-32 32-32h704c18 0 32 14 32 32v64c0 18-14 32-32 32H416c-18 0-32-14-32-32v-64zm736 224c18 0 32 14 32 32v64c0 18-14 32-32 32H416c-18 0-32-14-32-32v-64c0-18 14-32 32-32h704zm0 256c18 0 32 14 32 32v64c0 18-14 32-32 32H416c-18 0-32-14-32-32v-64c0-18 14-32 32-32h704z'/></svg>");
+      -webkit-mask-repeat: no-repeat;
+		}
+		.fa-file {
+			-webkit-mask: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1536 1792' xmlns='http://www.w3.org/2000/svg'><path d='M1468 380c37 37 68 111 68 164v1152c0 53-43 96-96 96H96c-53 0-96-43-96-96V96C0 43 43 0 96 0h896c53 0 127 31 164 68zm-444-244v376h376c-6-17-15-34-22-41l-313-313c-7-7-24-16-41-22zm384 1528V640H992c-53 0-96-43-96-96V128H128v1536h1280z'/></svg>");
+      -webkit-mask-repeat: no-repeat;
+		}
+		blockquote {
+			border-left: 4px solid rgb(220, 220, 220);
+			padding-left: 1.2em;
+			margin-left: 0;
+			opacity: 0.7;
+		}
+
+		.jop-tinymce table,
+		table {
+			text-align: left;
+			border-collapse: collapse;
+			border: 1px solid rgb(220, 220, 220);
+			background-color: #ffffff;
+		}
+
+		.jop-tinymce table td, .jop-tinymce table th,
+		table td, th {
+			text-align: left;
+			padding: .5em 1em .5em 1em;
+			font-size: 15;
+			color: #32373F;
+			font-family: 'Avenir Next', 'Avenir', 'Arial', sans-serif;
+		}
+
+		.jop-tinymce table td,
+		table td {
+			border: 1px solid rgb(220, 220, 220);
+		}
+
+		.jop-tinymce table th,
+		table th {
+			border: 1px solid rgb(220, 220, 220);
+			border-bottom: 2px solid rgb(220, 220, 220);
+			background-color: rgb(247, 247, 247);
+		}
+
+		.jop-tinymce table tr:nth-child(even),
+		table:has(thead) tr:nth-child(even) {
+			background-color: rgb(247, 247, 247);
+		}
+
+		.jop-tinymce table tr:hover,
+		table tr:hover {
+			background-color: #e5e5e5;
+		}
+
+		hr {
+			border: none;
+			border-bottom: 2px solid #dddddd;
+		}
+		img {
+			max-width: 100%;
+			height: auto;
+		}
+		
+		.inline-code,
+		.mce-content-body code {
+			border: 1px solid rgb(220, 220, 220);
+			background-color: rgb(243, 243, 243);
+			padding-right: .2em;
+			padding-left: .2em;
+			border-radius: .25em;
+			color: rgb(0,0,0);
+			font-size: .9em;
+		}
+
+		.highlighted-keyword {
+			background-color: #F3B717;
+			color: black;
+		}
+
+		
+	.not-loaded-resource img {
+		width: 1.15em;
+		height: 1.15em;
+		background: white;
+		padding: 2px !important;
+		border-radius: 2px;
+		box-shadow: 0 1px 3px #000000aa;
+	}
+
+	a.not-loaded-resource img {
+		margin-right: .2em;
+	}
+
+	a.not-loaded-resource {
+		display: flex;
+		flex-direction: row;
+		align-items: center;
+	}
+
+
+		.md-checkbox input[type=checkbox]:checked {
+			opacity: 0.7;
+		}
+
+		.jop-tinymce ul.joplin-checklist .checked,
+		.md-checkbox .checkbox-label-checked {
+			opacity: 0.5;
+		}
+
+		.exported-note {
+			padding: 1em;
+		}
+
+		.joplin-editable .joplin-source {
+			display: none;
+		}
+
+		mark {
+			background: #F7D26E;
+			color: black;
+		}
+
+		/* =============================================== */
+		/* For TinyMCE */
+		/* =============================================== */
+
+		.mce-content-body {
+			/* Note: we give a bit more padding at the bottom, to allow scrolling past the end of the document */
+			padding: 5px 10px 10em 0;
+		}
+
+		/*
+		.mce-content-body code {
+			background-color: transparent;
+		}
+		*/
+
+		.mce-content-body [data-mce-selected=inline-boundary] {
+			background-color: transparent;
+		}
+
+		.mce-content-body .joplin-editable {
+			cursor: pointer !important;
+		}
+
+		.mce-content-body.mce-content-readonly {
+			opacity: 0.5;
+		}
+
+		/* We need that to make sure click events have the A has a target */
+		.katex a span {
+			pointer-events: none;
+		}
+
+		.media-player {
+			width: 100%;
+			margin-top: 10px;
+		}
+
+		.media-player.media-pdf {
+			min-height: 35rem;
+			width: 100%;
+			max-width: 1000px;
+			margin: 0;
+			border: 0;
+			display: block;
+		}
+
+		/* Clear the CODE style if the element is within a joplin-editable block */
+		.mce-content-body .joplin-editable code {
+			border: none;
+			background: none;
+			padding: 0;
+			color: inherit;
+			font-size: inherit;
+		}
+
+		/* To make code blocks horizontally scrollable */
+		/* https://github.com/laurent22/joplin/issues/5740 */
+		pre.hljs {
+			overflow-x: auto;
+		}
+
+		.joplin-table-wrapper{
+			overflow-x: auto;
+			overflow-y: hidden;
+		}
+
+		/* =============================================== */
+		/* For TinyMCE */
+		/* =============================================== */
+
+		@media print {
+			body {
+				height: auto !important;
+			}
+
+			pre {
+				white-space: pre-wrap;
+			}
+
+			.code, .inline-code {
+				border: 1px solid #CBCBCB;
+			}
+
+			#joplin-container-content {
+				/* The height of the content is set dynamically by JavaScript (in updateBodyHeight) to go
+				   around various issues related to scrolling. However when printing we don't want this
+				   fixed size as that would crop the content. So we set it to auto here. "important" is
+				   needed to override the style set by JavaScript at the element-level. */
+				height: auto !important;
+			}
+		}
+	
+
+				.joplin-frontmatter-rendered {
+					margin-bottom: 1em;
+				}
+				.joplin-frontmatter-rendered pre.hljs {
+					margin: 0;
+					border-radius: 0;
+					white-space: pre-wrap;
+					word-break: break-word;
+				}
+				.joplin-frontmatter-marker {
+					margin: 0;
+					border: none;
+					border-top: 2px solid var(--joplin-divider-color, #ccc);
+				}
+			
+
+				/*
+					FOR THE MARKDOWN EDITOR
+				*/
+
+				/* Remove the indentation from the checkboxes at the root of the document
+				   (otherwise they are too far right), but keep it for their children to allow
+				   nested lists. Make sure this value matches the UL margin. */
+
+				li.md-checkbox {
+					list-style-type: none;
+				}
+
+				li.md-checkbox input[type=checkbox] {
+					margin-left: -1.71em;
+					margin-right: 0.7em;
+					position: relative;
+					top: 1px;
+				}
+				
+				ul.joplin-checklist {
+					list-style:none;
+				}
+
+				/*
+					FOR THE RICH TEXT EDITOR
+				*/
+
+				ul.joplin-checklist li::before {
+					content:"\f14a";
+					font-family:"Font Awesome 5 Free";
+					background-size: 16px 16px;
+					pointer-events: all;
+					cursor: pointer;
+					width: 1em;
+					height: 1em;
+					margin-left: -1.3em;
+					position: absolute;
+					color: #32373F;
+				}
+
+				.joplin-checklist li:not(.checked)::before {
+					content:"\f0c8";
+				}
+
+				.abc-notation-block svg {
+					background-color: white;
+				}
+				.joplin-abc-notation-rendered {
+					overflow-x: auto !important;
+					overflow-y: hidden;
+				}
+				@media print {
+					.joplin-abc-notation-rendered {
+						overflow: visible !important;
+					}
+
+					.joplin-abc-notation-rendered svg {
+						max-width: 100% !important;
+						height: auto !important;
+					}
+				}
+			
+.mermaid { width: 640px; }
+pre.mermaid[data-processed=true] { white-space: unset; }
+.mermaid-export-graph {
+					opacity: 0;
+					height: 0;
+					z-index: 1;
+					position: relative;
+				} 
+				.joplin-editable:hover .mermaid-export-graph,
+				.joplin-editable .mermaid-export-graph:has(:focus-visible) {
+					opacity: 1;
+				}
+				.mermaid-export-graph > button:hover {
+					background-color: #CBDAF1 !important;
+				}
+
+				.joplin-youtube-player-rendered {
+					width: 100%;
+					max-width: 100%;
+				}
+				.joplin-youtube-player-rendered iframe {
+					width: 100%;
+					aspect-ratio: 16 / 9;
+				}
+			</style><div id="rendered-md"><h2 id="26102026-1640">26/10/2026 16:40</h2>
+<h1 id="detector-frontend-cpu-and-host-interface-capacity-report">Detector frontend CPU and host-interface capacity report</h1>
+<p>Date: 2026-10-26</p>
+<h2 id="scope-and-interpretation">Scope and interpretation</h2>
+<p>This is a static source-code assessment of the production-derived SAMPIC,<br>
+HDSoC, WFD5, and MuSiP frontends available on this machine. It does not include<br>
+the ZeroMQ publisher, Gaudi sidecar, DQM gateway, webserver, kernel network<br>
+processing, or storage processes.</p>
+<p>In this report:</p>
+<ul>
+<li><strong>thread cost</strong> is the number of visible application execution threads;</li>
+<li><strong>peak core-equivalent</strong> means the maximum number of simultaneously busy<br>
+workers, where one continuously runnable worker is approximately one logical<br>
+CPU or <code class="inline-code">100%</code> in Linux <code class="inline-code">top</code>;</li>
+<li><strong>recommended physical cores</strong> is a conservative host allocation that leaves<br>
+capacity for MIDAS, interrupts, networking, and short bursts;</li>
+<li>a blocking thread costs essentially no core while it waits, even though it<br>
+still appears in the process thread count.</li>
+</ul>
+<p>MIDAS and linked libraries may create additional low-duty bookkeeping threads.<br>
+The only definitive way to obtain deployed CPU percentages is to measure the<br>
+real hardware at the intended event rate and payload size. The source analysis<br>
+below identifies which workers can become the limiting CPU consumers.</p>
+<h2 id="executive-capacity-table">Executive capacity table</h2>
+<div class="joplin-table-wrapper">
+<table>
+<thead>
+<tr>
+<th>Detector frontend instance</th>
+<th style="text-align:right">Application threads</th>
+<th style="text-align:right">Idle/background core cost</th>
+<th style="text-align:right">Peak core-equivalents</th>
+<th style="text-align:right">Recommended physical cores</th>
+<th>Primary host hardware</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SAMPIC</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">Low to roughly 1</td>
+<td style="text-align:right">Up to 3</td>
+<td style="text-align:right">4</td>
+<td>Private Ethernet connection to one crate</td>
+</tr>
+<tr>
+<td>HDSoC</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">Approximately 1 because MIDAS polled readout busy-polls</td>
+<td style="text-align:right">Up to 2</td>
+<td style="text-align:right">4</td>
+<td>Dedicated 1 GbE-class NIC</td>
+</tr>
+<tr>
+<td>WFD5/AMC13</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">Potentially 2 because two loops can spin</td>
+<td style="text-align:right">Up to 3</td>
+<td style="text-align:right">6</td>
+<td>10 GbE SFP+ data NIC and management Ethernet</td>
+</tr>
+<tr>
+<td>MuSiP data plus config pair</td>
+<td style="text-align:right">3 base across 2 processes</td>
+<td style="text-align:right">Low in the checked-out build</td>
+<td style="text-align:right">Unknown production value; nominally 1–2</td>
+<td style="text-align:right">4, pending real DMA test</td>
+<td>A10 PCIe/DMA interface, optical links, optional parallel-port trigger</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The recommendations use physical cores, not SMT/hyperthreads. SMT siblings are<br>
+useful headroom but should not be treated as independent cores for sustained<br>
+packet parsing or event construction.</p>
+<h2 id="sampic">SAMPIC</h2>
+<h3 id="worker-inventory">Worker inventory</h3>
+<div class="joplin-table-wrapper">
+<table>
+<thead>
+<tr>
+<th>Worker</th>
+<th>Purpose</th>
+<th>Waiting behavior</th>
+<th>Full-core risk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MIDAS/main thread</td>
+<td>Run transitions, ODB, control, and MIDAS communication</td>
+<td><code class="inline-code">EQ_USER</code> main scheduling normally waits</td>
+<td>No under ordinary operation</td>
+</tr>
+<tr>
+<td><code class="inline-code">sampic_collector</code></td>
+<td>Calls the vendor acquisition API, reads frame blocks, decodes vendor events, and pushes decoded <code class="inline-code">SampicEvent</code> objects</td>
+<td>A failed/no-frame read retries with a configurable sleep; default retry sleep is 100 microseconds</td>
+<td><strong>Yes</strong> at sustained input or if vendor calls/retries remain continuously runnable</td>
+</tr>
+<tr>
+<td><code class="inline-code">fe_collector</code></td>
+<td>Converts decoded vendor events into time-grouped, external-trigger, or pass-through frontend events and constructs bank objects</td>
+<td>Blocks in <code class="inline-code">waitForNew()</code> for up to the configured timeout when no decoded event is available</td>
+<td>Normally no when idle; <strong>yes</strong> while draining a sustained backlog</td>
+</tr>
+<tr>
+<td>Event writer</td>
+<td>Waits for completed frontend events, serializes their banks, and writes them to the MIDAS ring buffer</td>
+<td>Blocks in <code class="inline-code">waitAndPop()</code> for up to 10 ms when idle</td>
+<td>Normally no when idle; can approach <strong>one core</strong> at maximum serialization/output rate</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Evidence:</p>
+<ul>
+<li>the writer thread is created in <code class="inline-code">/home/jack/cpp_projects/sampic_daq/frontend.cpp</code>;</li>
+<li>the two collector workers are <code class="inline-code">PollingWorker</code> instances in<br>
+<code class="inline-code">include/integration/sampic/collector/sampic_collector.h</code> and<br>
+<code class="inline-code">include/processing/sampic_processing/collector/frontend_event_collector.h</code>;</li>
+<li>hardware read/decode occurs in<br>
+<code class="inline-code">src/integration/sampic/collector/modes/default/default_mode.cpp</code>;</li>
+<li>the frontend collector blocks in <code class="inline-code">waitForNew()</code> in the concrete collector<br>
+modes;</li>
+<li>the writer blocks on the completed-event buffer before composing MIDAS banks.</li>
+</ul>
+<h3 id="affinity-constraint">Affinity constraint</h3>
+<p>The acquisition worker is hard-pinned to logical CPU 0 and the frontend event<br>
+collector to logical CPU 1. Every process uses those same values. Therefore,<br>
+running two SAMPIC frontends on one host currently places both acquisition<br>
+workers on CPU 0 and both event-building workers on CPU 1. Additional idle<br>
+cores do not solve that contention.</p>
+<p>Before colocating SAMPIC crates, make the core hints configurable or offset them<br>
+by frontend index. With the current code, one frontend per readout machine is<br>
+the safe arrangement.</p>
+<h3 id="scaling-cost">Scaling cost</h3>
+<div class="joplin-table-wrapper">
+<table>
+<thead>
+<tr>
+<th style="text-align:right">SAMPIC instances</th>
+<th style="text-align:right">Threads</th>
+<th style="text-align:right">Peak core-equivalents</th>
+<th style="text-align:right">Recommended physical cores</th>
+<th>Current-affinity result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">1</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">4</td>
+<td>Valid: workers occupy CPUs 0 and 1</td>
+</tr>
+<tr>
+<td style="text-align:right">2</td>
+<td style="text-align:right">8</td>
+<td style="text-align:right">6</td>
+<td style="text-align:right">8</td>
+<td><strong>Not valid without affinity changes:</strong> both processes collide on CPUs 0 and 1</td>
+</tr>
+<tr>
+<td style="text-align:right">N</td>
+<td style="text-align:right"><code class="inline-code">4N</code></td>
+<td style="text-align:right"><code class="inline-code">3N</code></td>
+<td style="text-align:right"><code class="inline-code">4N</code></td>
+<td>All <code class="inline-code">N</code> processes collide on CPUs 0 and 1</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The <code class="inline-code">3N</code> peak is a capacity bound, not a claim that every worker is continuously<br>
+busy. At modest rates the grouping and writer workers should spend most of<br>
+their time blocked.</p>
+<h3 id="required-host-connection">Required host connection</h3>
+<p>One frontend controls one network-connected crate. The configured deployments<br>
+are N1 at <code class="inline-code">192.168.0.13:27013</code> and N2 at <code class="inline-code">192.168.0.14:27014</code>. The host needs a<br>
+private Ethernet route/NIC to that subnet. A separate MIDAS/control interface<br>
+or VLAN is preferable. Although FTDI libraries are linked as part of the vendor<br>
+package, the configured PIONEER crates use the IP connection path; the source<br>
+does not show a required USB adapter for normal operation.</p>
+<h2 id="hdsoc">HDSoC</h2>
+<h3 id="worker-inventory-2">Worker inventory</h3>
+<div class="joplin-table-wrapper">
+<table>
+<thead>
+<tr>
+<th>Worker</th>
+<th>Purpose</th>
+<th>Waiting behavior</th>
+<th>Full-core risk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MIDAS/main polling thread</td>
+<td>Checks the UDP byte buffer, parses packets, builds NALU events, packages MIDAS events, and handles control</td>
+<td><code class="inline-code">EQ_POLLED</code> causes the MIDAS scheduler to poll continuously while running; the frontend's 1 ms interval gates parsing but does not put the scheduler to sleep</td>
+<td><strong>Yes</strong>, including significant idle/run background usage</td>
+</tr>
+<tr>
+<td>NALU UDP receiver</td>
+<td>Blocks in <code class="inline-code">recvfrom()</code>, validates packet framing, and appends payload bytes to the shared receive buffer</td>
+<td>Kernel-blocked when no UDP packet is present</td>
+<td>No when idle; <strong>possibly one core</strong> near network/packet-rate saturation</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The library also contains an optional <code class="inline-code">NaluEventCollector</code> processing thread,<br>
+but this frontend does not call <code class="inline-code">NaluEventCollector::start()</code>. It starts only<br>
+the UDP receiver and calls <code class="inline-code">collect()</code> synchronously from the MIDAS polling<br>
+path, so that optional thread is not counted.</p>
+<h3 id="scaling-cost-2">Scaling cost</h3>
+<div class="joplin-table-wrapper">
+<table>
+<thead>
+<tr>
+<th style="text-align:right">HDSoC instances</th>
+<th style="text-align:right">Threads</th>
+<th style="text-align:right">Expected baseline while running</th>
+<th style="text-align:right">Peak core-equivalents</th>
+<th style="text-align:right">Recommended physical cores</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">1</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">About 1 core</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">4</td>
+</tr>
+<tr>
+<td style="text-align:right">2</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">About 2 cores</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">8</td>
+</tr>
+<tr>
+<td style="text-align:right">N</td>
+<td style="text-align:right"><code class="inline-code">2N</code></td>
+<td style="text-align:right">About <code class="inline-code">N</code> cores</td>
+<td style="text-align:right"><code class="inline-code">2N</code></td>
+<td style="text-align:right"><code class="inline-code">4N</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The recommendation is deliberately larger than the application thread count<br>
+to leave capacity for UDP receive interrupts and the kernel networking stack.<br>
+Changing this frontend from continuously polled MIDAS equipment to an<br>
+event-driven/ring-buffer design could remove much of the <code class="inline-code">N</code>-core baseline.</p>
+<h3 id="required-host-connection-2">Required host connection</h3>
+<p>Each NALU/HDSoC board sends data over UDP on a 1 GbE-class link and is also<br>
+configured by IP. Use a dedicated NIC or dedicated NIC queue where practical,<br>
+with a static host address, sufficient socket receive buffers, and the board's<br>
+configured UDP destination port. No detector-specific PCIe readout device is<br>
+visible in this frontend.</p>
+<h2 id="wfd5-amc13">WFD5 / AMC13</h2>
+<h3 id="worker-inventory-3">Worker inventory</h3>
+<div class="joplin-table-wrapper">
+<table>
+<thead>
+<tr>
+<th>Worker</th>
+<th>Purpose</th>
+<th>Waiting behavior</th>
+<th>Full-core risk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MIDAS/main polling thread</td>
+<td>Polls the processed/GPU buffer, creates MIDAS events, handles run control and hardware configuration</td>
+<td><code class="inline-code">EQ_POLLED</code>; MIDAS continuously calls the inexpensive buffer check while running</td>
+<td><strong>Yes</strong>: likely consumes most of one core while a run is active</td>
+</tr>
+<tr>
+<td>10 GbE TCP worker</td>
+<td>Reads AMC13 headers/data/trailers, validates and unpacks block framing, and fills the TCP ring buffer</td>
+<td>Normally blocks in socket reads during an active run</td>
+<td><strong>Yes</strong> at high bandwidth. It also busy-spins with no sleep when the run is inactive or when its ring buffer is full, so it can consume a core unexpectedly</td>
+</tr>
+<tr>
+<td>Processing worker (<code class="inline-code">gpu_thread</code>)</td>
+<td>Drains the TCP buffer, extracts WFD5 structures, performs enabled processing, and fills the buffer consumed by MIDAS</td>
+<td>Sleeps 100 microseconds when disabled or caught up</td>
+<td>No when caught up; <strong>yes</strong> at sustained input. It exists even when CUDA is disabled</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code class="inline-code">TCP_THREAD_NUM_MAX</code> is currently one, so there is one TCP worker per frontend.<br>
+The checked-in main Makefile has <code class="inline-code">USE_GPU=0</code>; a GPU is not required by that<br>
+configuration. The name <code class="inline-code">gpu_thread</code> describes the legacy pipeline stage, not<br>
+proof that work is being executed on a GPU.</p>
+<p>The inactive-run and full-buffer spin loops are avoidable CPU costs. Adding a<br>
+condition variable or bounded sleep would materially reduce idle CPU without<br>
+changing data processing.</p>
+<h3 id="scaling-cost-3">Scaling cost</h3>
+<div class="joplin-table-wrapper">
+<table>
+<thead>
+<tr>
+<th style="text-align:right">WFD5 instances</th>
+<th style="text-align:right">Threads</th>
+<th style="text-align:right">Possible idle/background cost</th>
+<th style="text-align:right">Peak core-equivalents</th>
+<th style="text-align:right">Recommended physical cores</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">1</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">Up to 2 cores with current spin behavior</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">6</td>
+</tr>
+<tr>
+<td style="text-align:right">2</td>
+<td style="text-align:right">6</td>
+<td style="text-align:right">Up to 4 cores</td>
+<td style="text-align:right">6</td>
+<td style="text-align:right">12</td>
+</tr>
+<tr>
+<td style="text-align:right">N</td>
+<td style="text-align:right"><code class="inline-code">3N</code></td>
+<td style="text-align:right">Up to <code class="inline-code">2N</code> cores</td>
+<td style="text-align:right"><code class="inline-code">3N</code></td>
+<td style="text-align:right"><code class="inline-code">6N</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>This is based on the accessible g-2-derived <code class="inline-code">CaloReadoutAMC13</code> frontend. If a<br>
+newer standalone PIONEER WFD5 frontend exists outside the checked-out source,<br>
+its thread and hardware costs must be assessed independently.</p>
+<h3 id="required-host-connection-3">Required host connection</h3>
+<p>One frontend reads one AMC13/µTCA system. The readout computer needs:</p>
+<ul>
+<li>one 10 GbE SFP+ data interface and suitable optical/DAC connection to AMC13;</li>
+<li>Ethernet access to the µTCA management/IPbus network;</li>
+<li>the associated µTCA crate containing WFD5 cards, AMC13, FC7 trigger/encoder,<br>
+and MCH;</li>
+<li>no CUDA GPU for the current <code class="inline-code">USE_GPU=0</code> build;</li>
+<li>no parallel-port interface for the current <code class="inline-code">USE_PARALLEL_PORT=0</code> build.</li>
+</ul>
+<p>At 10 GbE rates, NIC queue placement, IRQ affinity, NUMA placement, and memory<br>
+bandwidth can matter more than raw thread count.</p>
+<h2 id="musip">MuSiP</h2>
+<h3 id="process-and-worker-inventory">Process and worker inventory</h3>
+<p>MuSiP is represented by two MIDAS processes rather than one monolithic<br>
+frontend.</p>
+<div class="joplin-table-wrapper">
+<table>
+<thead>
+<tr>
+<th>Process/worker</th>
+<th>Purpose</th>
+<th>Waiting behavior</th>
+<th>Full-core risk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Data frontend main thread</td>
+<td>Run transitions, ODB, MIDAS control, and ring-buffer forwarding</td>
+<td><code class="inline-code">EQ_USER</code>; normally waits</td>
+<td>No under ordinary operation</td>
+</tr>
+<tr>
+<td>Data readout thread</td>
+<td>Intended to read DMA blocks, group hit banks, and write MIDAS events</td>
+<td>In the checked-out build the real-hardware path is disabled; the visible non-dummy loop sleeps 10 ms. Software dummy mode emits a burst and sleeps 1 second</td>
+<td>No in the current build; <strong>unknown</strong> for the missing/restored production DMA loop</td>
+</tr>
+<tr>
+<td>Config frontend main thread</td>
+<td>Configures FEBs and produces periodic slow-control/status banks</td>
+<td>Periodic one-second equipment and blocking hardware operations</td>
+<td>No sustained full core expected</td>
+</tr>
+<tr>
+<td>Dummy FEB slow-control thread</td>
+<td>Simulates slow-control behavior when hardware is absent</td>
+<td>Sleeps for one second</td>
+<td>No; simulation-only</td>
+</tr>
+<tr>
+<td>Optional parport trigger client/server</td>
+<td>Waits for trigger notifications and optionally owns the parallel-port device</td>
+<td>Expected to block on device/socket activity</td>
+<td>No sustained core expected, but exact source is not present in this checkout</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="production-readiness-qualification">Production-readiness qualification</h3>
+<p>The current checkout unconditionally defines <code class="inline-code">NO_A10_BOARD</code>, disabling the<br>
+A10 hardware path. Additionally, when software dummy mode is false, the visible<br>
+data readout loop sleeps instead of retrieving DMA blocks. A trustworthy<br>
+production CPU estimate is therefore impossible from this revision. Restore<br>
+or identify the deployed hardware readout implementation and benchmark it<br>
+before purchasing a tightly sized host.</p>
+<h3 id="scaling-cost-4">Scaling cost</h3>
+<p>If each MuSiP station has its own data and config pair:</p>
+<div class="joplin-table-wrapper">
+<table>
+<thead>
+<tr>
+<th style="text-align:right">Complete MuSiP stations</th>
+<th style="text-align:right">Base threads</th>
+<th style="text-align:right">Nominal peak before DMA validation</th>
+<th style="text-align:right">Recommended physical cores</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">1</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">1–2 core-equivalents</td>
+<td style="text-align:right">4</td>
+</tr>
+<tr>
+<td style="text-align:right">2</td>
+<td style="text-align:right">6</td>
+<td style="text-align:right">2–4 core-equivalents</td>
+<td style="text-align:right">8</td>
+</tr>
+<tr>
+<td style="text-align:right">N</td>
+<td style="text-align:right"><code class="inline-code">3N</code></td>
+<td style="text-align:right">approximately <code class="inline-code">1N–2N</code>, unvalidated</td>
+<td style="text-align:right"><code class="inline-code">4N</code> pending measurement</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>If one config frontend legitimately serves <code class="inline-code">N</code> data frontends, the base thread<br>
+formula becomes <code class="inline-code">2N + 1</code> rather than <code class="inline-code">3N</code>. Optional trigger and simulation<br>
+threads must be added separately.</p>
+<h3 id="required-host-connection-4">Required host connection</h3>
+<p>The intended hardware implementation opens <code class="inline-code">/dev/mudaq0</code> and<br>
+<code class="inline-code">/dev/mudaq0_dmabuf</code> and memory-maps a DMA region. The host therefore needs:</p>
+<ul>
+<li>the compatible A10/Arria-10 PCIe readout or switching-board interface;</li>
+<li>a suitable PCIe slot and NUMA placement;</li>
+<li>the matching MuDAQ kernel and DMA-buffer drivers;</li>
+<li>optical links from the switching/readout board to the detector FEBs;</li>
+<li>an optional physical parallel-port trigger interface and its driver when<br>
+that trigger mode is used;</li>
+<li>ordinary Ethernet for MIDAS and control traffic.</li>
+</ul>
+<p>Unlike the Ethernet-only frontends, this frontend cannot move transparently<br>
+between machines or containers without PCIe/device passthrough and host kernel<br>
+support.</p>
+<h2 id="general-n-instance-formulas">General N-instance formulas</h2>
+<p>Let:</p>
+<ul>
+<li><code class="inline-code">S</code> = SAMPIC frontend processes;</li>
+<li><code class="inline-code">H</code> = HDSoC frontend processes;</li>
+<li><code class="inline-code">W</code> = WFD5/AMC13 frontend processes;</li>
+<li><code class="inline-code">M</code> = complete MuSiP data/config stations.</li>
+</ul>
+<p>Then the source-visible application thread count is approximately:</p>
+<div class="joplin-editable"><pre class="joplin-source" hidden data-joplin-language="text" data-joplin-source-open="```text&#10;" data-joplin-source-close="&#10;```">threads = 4S + 2H + 3W + 3M</pre><pre class="hljs"><code>threads = 4S + 2H + 3W + 3M</code></pre></div>
+<p>The conservative frontend-only physical-core recommendation is:</p>
+<div class="joplin-editable"><pre class="joplin-source" hidden data-joplin-language="text" data-joplin-source-open="```text&#10;" data-joplin-source-close="&#10;```">physical cores = 4S + 4H + 6W + 4M</pre><pre class="hljs"><code>physical cores = 4S + 4H + 6W + 4M</code></pre></div>
+<p>This formula assumes isolation appropriate for reliable DAQ, not maximum host<br>
+packing. If multiple frontend types share a host, also reserve at least two<br>
+physical cores for the OS, interrupts, MIDAS server activity, and operational<br>
+headroom. Publisher/Gaudi capacity must be added separately.</p>
+<p>For one of every detector frontend:</p>
+<div class="joplin-editable"><pre class="joplin-source" hidden data-joplin-language="text" data-joplin-source-open="```text&#10;" data-joplin-source-close="&#10;```">application threads: 12
+recommended frontend cores: 18
+recommended colocated host total before publisher/Gaudi: at least 20 physical cores</pre><pre class="hljs"><code>application threads: 12
+recommended frontend cores: 18
+recommended colocated host total before publisher/Gaudi: at least 20 physical cores</code></pre></div>
+<p>For two of every detector frontend:</p>
+<div class="joplin-editable"><pre class="joplin-source" hidden data-joplin-language="text" data-joplin-source-open="```text&#10;" data-joplin-source-close="&#10;```">application threads: 24
+recommended frontend cores: 36
+recommended colocated host total before publisher/Gaudi: at least 38 physical cores</pre><pre class="hljs"><code>application threads: 24
+recommended frontend cores: 36
+recommended colocated host total before publisher/Gaudi: at least 38 physical cores</code></pre></div>
+<p>These combined-host figures are intentionally conservative and do not mean a<br>
+single machine is operationally preferable. Detector-specific NICs, PCIe/NUMA<br>
+placement, failure isolation, and the current SAMPIC affinity collision favor<br>
+separate readout hosts.</p>
+<h2 id="measurement-plan-for-final-sizing">Measurement plan for final sizing</h2>
+<p>Static analysis provides bounds, not deployed CPU percentages. For each real<br>
+frontend, collect per-thread utilization at nominal rate, expected peak rate,<br>
+and deliberate overload:</p>
+<div class="joplin-editable"><pre class="joplin-source" hidden data-joplin-language="bash" data-joplin-source-open="```bash&#10;" data-joplin-source-close="&#10;```">pidstat -t -p FRONTEND_PID 1
+ps -L -o pid,tid,psr,pcpu,stat,comm -p FRONTEND_PID
+taskset -pc FRONTEND_PID</pre><pre class="hljs"><code>pidstat -t -p FRONTEND_PID 1
+ps -L -o pid,tid,psr,pcpu,<span class="hljs-built_in">stat</span>,<span class="hljs-built_in">comm</span> -p FRONTEND_PID
+taskset -pc FRONTEND_PID</code></pre></div>
+<p>For Ethernet frontends also record:</p>
+<div class="joplin-editable"><pre class="joplin-source" hidden data-joplin-language="bash" data-joplin-source-open="```bash&#10;" data-joplin-source-close="&#10;```">sar -n DEV 1
+ethtool -S INTERFACE
+cat /proc/interrupts</pre><pre class="hljs"><code>sar -n DEV 1
+ethtool -S INTERFACE
+<span class="hljs-built_in">cat</span> /proc/interrupts</code></pre></div>
+<p>Report the 50th, 95th, and maximum per-thread CPU utilization, event rate,<br>
+payload bandwidth, drop count, ring-buffer occupancy, and interrupt rate. A<br>
+safe deployment target is sustained 95th-percentile utilization below about<br>
+70% on every acquisition-critical core, leaving room for bursts and run<br>
+transitions.</p>
+<hr>
+<h2 id="26102026-1755">26/10/2026 17:55</h2>
+<h1 id="one-wfd5-μtca-crate-requirements">One WFD5 µTCA Crate Requirements</h1>
+<p>This checklist summarizes the hardware, cabling, host, network, and software needed to operate one crate using the g-2-modified DAQ described in <a data-from-md title='https://jaca230.github.io/teststand_daq_manual/' href='https://jaca230.github.io/teststand_daq_manual/'>teststand_daq_manual</a>.</p>
+<h2 id="crate-hardware">Crate hardware</h2>
+<ul data-is-checklist="1">
+<li class="md-checkbox joplin-checkbox"><div class="checkbox-wrapper"><input type="checkbox" id="md-checkbox-138" onclick="
+		try {
+			if (this.checked) {
+				this.setAttribute('checked', 'checked');
+			} else {
+				this.removeAttribute('checked');
+			}
+
+			postMessage('checkboxclick:unchecked:316');
+			const label = document.getElementById(&quot;cb-label-md-checkbox-138&quot;);
+			label.classList.remove(this.checked ? 'checkbox-label-unchecked' : 'checkbox-label-checked');
+			label.classList.add(this.checked ? 'checkbox-label-checked' : 'checkbox-label-unchecked');
+		} catch (error) {
+			console.warn('Checkbox unchecked:316 error', error);
+		}
+		return true;
+	"><label id="cb-label-md-checkbox-138" for="md-checkbox-138" class="checkbox-label-unchecked"><strong>1 powered µTCA crate/chassis</strong> with suitable cooling and enough AMC slots.</label></div></li>
+<li class="md-checkbox joplin-checkbox"><div class="checkbox-wrapper"><input type="checkbox" id="md-checkbox-139" onclick="
+		try {
+			if (this.checked) {
+				this.setAttribute('checked', 'checked');
+			} else {
+				this.removeAttribute('checked');
+			}
+
+			postMessage('checkboxclick:unchecked:317');
+			const label = document.getElementById(&quot;cb-label-md-checkbox-139&quot;);
+			label.classList.remove(this.checked ? 'checkbox-label-unchecked' : 'checkbox-label-checked');
+			label.classList.add(this.checked ? 'checkbox-label-checked' : 'checkbox-label-unchecked');
+		} catch (error) {
+			console.warn('Checkbox unchecked:317 error', error);
+		}
+		return true;
+	"><label id="cb-label-md-checkbox-139" for="md-checkbox-139" class="checkbox-label-unchecked"><strong>1 MCH (MicroTCA Carrier Hub)</strong>, either the documented VadaTech unit or a compatible N.A.T. MCH.</label></div></li>
+<li class="md-checkbox joplin-checkbox"><div class="checkbox-wrapper"><input type="checkbox" id="md-checkbox-140" onclick="
+		try {
+			if (this.checked) {
+				this.setAttribute('checked', 'checked');
+			} else {
+				this.removeAttribute('checked');
+			}
+
+			postMessage('checkboxclick:unchecked:318');
+			const label = document.getElementById(&quot;cb-label-md-checkbox-140&quot;);
+			label.classList.remove(this.checked ? 'checkbox-label-unchecked' : 'checkbox-label-checked');
+			label.classList.add(this.checked ? 'checkbox-label-checked' : 'checkbox-label-unchecked');
+		} catch (error) {
+			console.warn('Checkbox unchecked:318 error', error);
+		}
+		return true;
+	"><label id="cb-label-md-checkbox-140" for="md-checkbox-140" class="checkbox-label-unchecked"><strong>1 AMC13</strong> to aggregate triggered WFD5 data and transmit it to the readout computer.</label></div></li>
+<li class="md-checkbox joplin-checkbox"><div class="checkbox-wrapper"><input type="checkbox" id="md-checkbox-141" onclick="
+		try {
+			if (this.checked) {
+				this.setAttribute('checked', 'checked');
+			} else {
+				this.removeAttribute('checked');
+			}
+
+			postMessage('checkboxclick:unchecked:319');
+			const label = document.getElementById(&quot;cb-label-md-checkbox-141&quot;);
+			label.classList.remove(this.checked ? 'checkbox-label-unchecked' : 'checkbox-label-checked');
+			label.classList.add(this.checked ? 'checkbox-label-checked' : 'checkbox-label-unchecked');
+		} catch (error) {
+			console.warn('Checkbox unchecked:319 error', error);
+		}
+		return true;
+	"><label id="cb-label-md-checkbox-141" for="md-checkbox-141" class="checkbox-label-unchecked"><strong>1 FC7</strong> to distribute timing, trigger, and control signals.</label></div></li>
+<li class="md-checkbox joplin-checkbox"><div class="checkbox-wrapper"><input type="checkbox" id="md-checkbox-142" onclick="
+		try {
+			if (this.checked) {
+				this.setAttribute('checked', 'checked');
+			} else {
+				this.removeAttribute('checked');
+			}
+
+			postMessage('checkboxclick:unchecked:320');
+			const label = document.getElementById(&quot;cb-label-md-checkbox-142&quot;);
+			label.classList.remove(this.checked ? 'checkbox-label-unchecked' : 'checkbox-label-checked');
+			label.classList.add(this.checked ? 'checkbox-label-checked' : 'checkbox-label-unchecked');
+		} catch (error) {
+			console.warn('Checkbox unchecked:320 error', error);
+		}
+		return true;
+	"><label id="cb-label-md-checkbox-142" for="md-checkbox-142" class="checkbox-label-unchecked"><strong>1 FC7 SFP-interface FMC</strong>, normally installed in the FC7's top FMC position.</label></div></li>
+<li class="md-checkbox joplin-checkbox"><div class="checkbox-wrapper"><input type="checkbox" id="md-checkbox-143" onclick="
+		try {
+			if (this.checked) {
+				this.setAttribute('checked', 'checked');
+			} else {
+				this.removeAttribute('checked');
+			}
+
+			postMessage('checkboxclick:unchecked:321');
+			const label = document.getElementById(&quot;cb-label-md-checkbox-143&quot;);
+			label.classList.remove(this.checked ? 'checkbox-label-unchecked' : 'checkbox-label-checked');
+			label.classList.add(this.checked ? 'checkbox-label-checked' : 'checkbox-label-unchecked');
+		} catch (error) {
+			console.warn('Checkbox unchecked:321 error', error);
+		}
+		return true;
+	"><label id="cb-label-md-checkbox-143" for="md-checkbox-143" class="checkbox-label-unchecked"><strong>1 FC7 trigger/clock digital-I/O FMC</strong>, normally installed in the bottom FMC position.</label></div></li>
+<li class="md-checkbox joplin-checkbox"><div class="checkbox-wrapper"><input type="checkbox" id="md-checkbox-144" onclick="
+		try {
+			if (this.checked) {
+				this.setAttribute('checked', 'checked');
+			} else {
+				this.removeAttribute('checked');
+			}
+
+			postMessage('checkboxclick:unchecked:322');
+			const label = document.getElementById(&quot;cb-label-md-checkbox-144&quot;);
+			label.classList.remove(this.checked ? 'checkbox-label-unchecked' : 'checkbox-label-checked');
+			label.classList.add(this.checked ? 'checkbox-label-checked' : 'checkbox-label-unchecked');
+		} catch (error) {
+			console.warn('Checkbox unchecked:322 error', error);
+		}
+		return true;
+	"><label id="cb-label-md-checkbox-144" for="md-checkbox-144" class="checkbox-label-unchecked"><strong>WFD5 digitizers</strong>. Each WFD5 accepts five differential input channels; add WFD5s according to the required channel count and available crate slots.</label></div></li>
+</ul>
+<h2 id="detector-trigger-and-clock-connections">Detector, trigger, and clock connections</h2>
+<ul data-is-checklist="1">
+<li class="md-checkbox joplin-checkbox"><div class="checkbox-wrapper"><input type="checkbox" id="md-checkbox-145" onclick="
+		try {
+			if (this.checked) {
+				this.setAttribute('checked', 'checked');
+			} else {
+				this.removeAttribute('checked');
+			}
+
+			postMessage('checkboxclick:unchecked:326');
+			const label = document.getElementById(&quot;cb-label-md-checkbox-145&quot;);
+			label.classList.remove(this.checked ? 'checkbox-label-unchecked' : 'checkbox-label-checked');
+			label.classList.add(this.checked ? 'checkbox-label-checked' : 'checkbox-label-unchecked');
+		} catch (error) {
+			console.warn('Checkbox unchecked:326 error', error);
+		}
+		return true;
+	"><label id="cb-label-md-checkbox-145" for="md-checkbox-145" class="checkbox-label-unchecked"><strong>1 pentapus cable per WFD5</strong> carrying as many as five differential detector signals into that WFD5.</label></div></li>
+<li class="md-checkbox joplin-checkbox"><div class="checkbox-wrapper"><input type="checkbox" id="md-checkbox-146" onclick="
+		try {
+			if (this.checked) {
+				this.setAttribute('checked', 'checked');
+			} else {
+				this.removeAttribute('checked');
+			}
+
+			postMessage('checkboxclick:unchecked:327');
+			const label = document.getElementById(&quot;cb-label-md-checkbox-146&quot;);
+			label.classList.remove(this.checked ? 'checkbox-label-unchecked' : 'checkbox-label-checked');
+			label.classList.add(this.checked ? 'checkbox-label-checked' : 'checkbox-label-unchecked');
+		} catch (error) {
+			console.warn('Checkbox unchecked:327 error', error);
+		}
+		return true;
+	"><label id="cb-label-md-checkbox-146" for="md-checkbox-146" class="checkbox-label-unchecked">A compatible differential signal source for every channel being digitized.</label></div></li>
+<li class="md-checkbox joplin-checkbox"><div class="checkbox-wrapper"><input type="checkbox" id="md-checkbox-147" onclick="
+		try {
+			if (this.checked) {
+				this.setAttribute('checked', 'checked');
+			} else {
+				this.removeAttribute('checked');
+			}
+
+			postMessage('checkboxclick:unchecked:328');
+			const label = document.getElementById(&quot;cb-label-md-checkbox-147&quot;);
+			label.classList.remove(this.checked ? 'checkbox-label-unchecked' : 'checkbox-label-checked');
+			label.classList.add(this.checked ? 'checkbox-label-checked' : 'checkbox-label-unchecked');
+		} catch (error) {
+			console.warn('Checkbox unchecked:328 error', error);
+		}
+		return true;
+	"><label id="cb-label-md-checkbox-147" for="md-checkbox-147" class="checkbox-label-unchecked">A readout trigger source. If using external triggers, this needs to be constructed. If using self triggering, the FC7's internal trigger can be used to facilitate readout.</label></div></li>
+<li class="md-checkbox joplin-checkbox"><div class="checkbox-wrapper"><input type="checkbox" id="md-checkbox-148" onclick="
+		try {
+			if (this.checked) {
+				this.setAttribute('checked', 'checked');
+			} else {
+				this.removeAttribute('checked');
+			}
+
+			postMessage('checkboxclick:unchecked:329');
+			const label = document.getElementById(&quot;cb-label-md-checkbox-148&quot;);
+			label.classList.remove(this.checked ? 'checkbox-label-unchecked' : 'checkbox-label-checked');
+			label.classList.add(this.checked ? 'checkbox-label-checked' : 'checkbox-label-unchecked');
+		} catch (error) {
+			console.warn('Checkbox unchecked:329 error', error);
+		}
+		return true;
+	"><label id="cb-label-md-checkbox-148" for="md-checkbox-148" class="checkbox-label-unchecked">A stable <strong>40 MHz clock source</strong> for the documented external-trigger arrangement.</label></div></li>
+<li class="md-checkbox joplin-checkbox"><div class="checkbox-wrapper"><input type="checkbox" id="md-checkbox-149" onclick="
+		try {
+			if (this.checked) {
+				this.setAttribute('checked', 'checked');
+			} else {
+				this.removeAttribute('checked');
+			}
+
+			postMessage('checkboxclick:unchecked:330');
+			const label = document.getElementById(&quot;cb-label-md-checkbox-149&quot;);
+			label.classList.remove(this.checked ? 'checkbox-label-unchecked' : 'checkbox-label-checked');
+			label.classList.add(this.checked ? 'checkbox-label-checked' : 'checkbox-label-unchecked');
+		} catch (error) {
+			console.warn('Checkbox unchecked:330 error', error);
+		}
+		return true;
+	"><label id="cb-label-md-checkbox-149" for="md-checkbox-149" class="checkbox-label-unchecked"><strong>1 signal-bank/breakout board</strong> for the documented external trigger and clock inputs.</label></div></li>
+<li class="md-checkbox joplin-checkbox"><div class="checkbox-wrapper"><input type="checkbox" id="md-checkbox-150" onclick="
+		try {
+			if (this.checked) {
+				this.setAttribute('checked', 'checked');
+			} else {
+				this.removeAttribute('checked');
+			}
+
+			postMessage('checkboxclick:unchecked:331');
+			const label = document.getElementById(&quot;cb-label-md-checkbox-150&quot;);
+			label.classList.remove(this.checked ? 'checkbox-label-unchecked' : 'checkbox-label-checked');
+			label.classList.add(this.checked ? 'checkbox-label-checked' : 'checkbox-label-unchecked');
+		} catch (error) {
+			console.warn('Checkbox unchecked:331 error', error);
+		}
+		return true;
+	"><label id="cb-label-md-checkbox-150" for="md-checkbox-150" class="checkbox-label-unchecked"><strong>1 Samtec <code class="inline-code">HHSC-108-40.00-SU-SU</code> ribbon cable</strong>, or the same family in a suitable length, between the signal-bank board and the FC7 trigger/clock interface.</label></div></li>
+</ul>
+<h2 id="optical-and-ethernet-links">Optical and Ethernet links</h2>
+<ul data-is-checklist="1">
+<li class="md-checkbox joplin-checkbox"><div class="checkbox-wrapper"><input type="checkbox" id="md-checkbox-151" onclick="
+		try {
+			if (this.checked) {
+				this.setAttribute('checked', 'checked');
+			} else {
+				this.removeAttribute('checked');
+			}
+
+			postMessage('checkboxclick:unchecked:335');
+			const label = document.getElementById(&quot;cb-label-md-checkbox-151&quot;);
+			label.classList.remove(this.checked ? 'checkbox-label-unchecked' : 'checkbox-label-checked');
+			label.classList.add(this.checked ? 'checkbox-label-checked' : 'checkbox-label-unchecked');
+		} catch (error) {
+			console.warn('Checkbox unchecked:335 error', error);
+		}
+		return true;
+	"><label id="cb-label-md-checkbox-151" for="md-checkbox-151" class="checkbox-label-unchecked"><strong>FC7-to-AMC13 trigger link:</strong></label></div>
+<ul data-is-checklist="1">
+<li class="md-checkbox joplin-checkbox"><div class="checkbox-wrapper"><input type="checkbox" id="md-checkbox-152" onclick="
+		try {
+			if (this.checked) {
+				this.setAttribute('checked', 'checked');
+			} else {
+				this.removeAttribute('checked');
+			}
+
+			postMessage('checkboxclick:unchecked:336');
+			const label = document.getElementById(&quot;cb-label-md-checkbox-152&quot;);
+			label.classList.remove(this.checked ? 'checkbox-label-unchecked' : 'checkbox-label-checked');
+			label.classList.add(this.checked ? 'checkbox-label-checked' : 'checkbox-label-unchecked');
+		} catch (error) {
+			console.warn('Checkbox unchecked:336 error', error);
+		}
+		return true;
+	"><label id="cb-label-md-checkbox-152" for="md-checkbox-152" class="checkbox-label-unchecked">2 compatible ordinary <strong>SFP</strong> optical transceivers, such as the documented Finisar devices: one in the FC7 and one in the AMC13's lower SFP position.</label></div></li>
+<li class="md-checkbox joplin-checkbox"><div class="checkbox-wrapper"><input type="checkbox" id="md-checkbox-153" onclick="
+		try {
+			if (this.checked) {
+				this.setAttribute('checked', 'checked');
+			} else {
+				this.removeAttribute('checked');
+			}
+
+			postMessage('checkboxclick:unchecked:337');
+			const label = document.getElementById(&quot;cb-label-md-checkbox-153&quot;);
+			label.classList.remove(this.checked ? 'checkbox-label-unchecked' : 'checkbox-label-checked');
+			label.classList.add(this.checked ? 'checkbox-label-checked' : 'checkbox-label-unchecked');
+		} catch (error) {
+			console.warn('Checkbox unchecked:337 error', error);
+		}
+		return true;
+	"><label id="cb-label-md-checkbox-153" for="md-checkbox-153" class="checkbox-label-unchecked">1 matching duplex optical-fibre cable.</label></div></li>
+</ul>
+</li>
+<li class="md-checkbox joplin-checkbox"><div class="checkbox-wrapper"><input type="checkbox" id="md-checkbox-154" onclick="
+		try {
+			if (this.checked) {
+				this.setAttribute('checked', 'checked');
+			} else {
+				this.removeAttribute('checked');
+			}
+
+			postMessage('checkboxclick:unchecked:338');
+			const label = document.getElementById(&quot;cb-label-md-checkbox-154&quot;);
+			label.classList.remove(this.checked ? 'checkbox-label-unchecked' : 'checkbox-label-checked');
+			label.classList.add(this.checked ? 'checkbox-label-checked' : 'checkbox-label-unchecked');
+		} catch (error) {
+			console.warn('Checkbox unchecked:338 error', error);
+		}
+		return true;
+	"><label id="cb-label-md-checkbox-154" for="md-checkbox-154" class="checkbox-label-unchecked"><strong>AMC13-to-host data link:</strong></label></div>
+<ul data-is-checklist="1">
+<li class="md-checkbox joplin-checkbox"><div class="checkbox-wrapper"><input type="checkbox" id="md-checkbox-155" onclick="
+		try {
+			if (this.checked) {
+				this.setAttribute('checked', 'checked');
+			} else {
+				this.removeAttribute('checked');
+			}
+
+			postMessage('checkboxclick:unchecked:339');
+			const label = document.getElementById(&quot;cb-label-md-checkbox-155&quot;);
+			label.classList.remove(this.checked ? 'checkbox-label-unchecked' : 'checkbox-label-checked');
+			label.classList.add(this.checked ? 'checkbox-label-checked' : 'checkbox-label-unchecked');
+		} catch (error) {
+			console.warn('Checkbox unchecked:339 error', error);
+		}
+		return true;
+	"><label id="cb-label-md-checkbox-155" for="md-checkbox-155" class="checkbox-label-unchecked">2 compatible <strong>SFP+</strong> 10GbE optical transceivers, such as the documented Avago devices: one in the AMC13's upper SFP+ position and one in the host 10GbE NIC.</label></div></li>
+<li class="md-checkbox joplin-checkbox"><div class="checkbox-wrapper"><input type="checkbox" id="md-checkbox-156" onclick="
+		try {
+			if (this.checked) {
+				this.setAttribute('checked', 'checked');
+			} else {
+				this.removeAttribute('checked');
+			}
+
+			postMessage('checkboxclick:unchecked:340');
+			const label = document.getElementById(&quot;cb-label-md-checkbox-156&quot;);
+			label.classList.remove(this.checked ? 'checkbox-label-unchecked' : 'checkbox-label-checked');
+			label.classList.add(this.checked ? 'checkbox-label-checked' : 'checkbox-label-unchecked');
+		} catch (error) {
+			console.warn('Checkbox unchecked:340 error', error);
+		}
+		return true;
+	"><label id="cb-label-md-checkbox-156" for="md-checkbox-156" class="checkbox-label-unchecked">1 matching duplex optical-fibre cable.</label></div></li>
+</ul>
+</li>
+<li class="md-checkbox joplin-checkbox"><div class="checkbox-wrapper"><input type="checkbox" id="md-checkbox-157" onclick="
+		try {
+			if (this.checked) {
+				this.setAttribute('checked', 'checked');
+			} else {
+				this.removeAttribute('checked');
+			}
+
+			postMessage('checkboxclick:unchecked:341');
+			const label = document.getElementById(&quot;cb-label-md-checkbox-157&quot;);
+			label.classList.remove(this.checked ? 'checkbox-label-unchecked' : 'checkbox-label-checked');
+			label.classList.add(this.checked ? 'checkbox-label-checked' : 'checkbox-label-unchecked');
+		} catch (error) {
+			console.warn('Checkbox unchecked:341 error', error);
+		}
+		return true;
+	"><label id="cb-label-md-checkbox-157" for="md-checkbox-157" class="checkbox-label-unchecked"><strong>MCH-to-host control link:</strong></label></div>
+<ul data-is-checklist="1">
+<li class="md-checkbox joplin-checkbox"><div class="checkbox-wrapper"><input type="checkbox" id="md-checkbox-158" onclick="
+		try {
+			if (this.checked) {
+				this.setAttribute('checked', 'checked');
+			} else {
+				this.removeAttribute('checked');
+			}
+
+			postMessage('checkboxclick:unchecked:342');
+			const label = document.getElementById(&quot;cb-label-md-checkbox-158&quot;);
+			label.classList.remove(this.checked ? 'checkbox-label-unchecked' : 'checkbox-label-checked');
+			label.classList.add(this.checked ? 'checkbox-label-checked' : 'checkbox-label-unchecked');
+		} catch (error) {
+			console.warn('Checkbox unchecked:342 error', error);
+		}
+		return true;
+	"><label id="cb-label-md-checkbox-158" for="md-checkbox-158" class="checkbox-label-unchecked">1 copper Ethernet cable from the MCH <code class="inline-code">GbE0</code>/1GbE port to the host's 1GbE interface or control-network switch.</label></div></li>
+</ul>
+</li>
+</ul>
+<p>Ordinary SFP and SFP+ modules are not interchangeable in this setup: the FC7-to-AMC13 trigger link uses SFP, while the AMC13-to-host data link uses SFP+.</p>
+<h2 id="readout-computer">Readout computer</h2>
+<ul data-is-checklist="1">
+<li class="md-checkbox joplin-checkbox"><div class="checkbox-wrapper"><input type="checkbox" id="md-checkbox-159" onclick="
+		try {
+			if (this.checked) {
+				this.setAttribute('checked', 'checked');
+			} else {
+				this.removeAttribute('checked');
+			}
+
+			postMessage('checkboxclick:unchecked:348');
+			const label = document.getElementById(&quot;cb-label-md-checkbox-159&quot;);
+			label.classList.remove(this.checked ? 'checkbox-label-unchecked' : 'checkbox-label-checked');
+			label.classList.add(this.checked ? 'checkbox-label-checked' : 'checkbox-label-unchecked');
+		} catch (error) {
+			console.warn('Checkbox unchecked:348 error', error);
+		}
+		return true;
+	"><label id="cb-label-md-checkbox-159" for="md-checkbox-159" class="checkbox-label-unchecked"><strong>1 1GbE network interface</strong> for MCH/IPMI and crate control.</label></div></li>
+<li class="md-checkbox joplin-checkbox"><div class="checkbox-wrapper"><input type="checkbox" id="md-checkbox-160" onclick="
+		try {
+			if (this.checked) {
+				this.setAttribute('checked', 'checked');
+			} else {
+				this.removeAttribute('checked');
+			}
+
+			postMessage('checkboxclick:unchecked:349');
+			const label = document.getElementById(&quot;cb-label-md-checkbox-160&quot;);
+			label.classList.remove(this.checked ? 'checkbox-label-unchecked' : 'checkbox-label-checked');
+			label.classList.add(this.checked ? 'checkbox-label-checked' : 'checkbox-label-unchecked');
+		} catch (error) {
+			console.warn('Checkbox unchecked:349 error', error);
+		}
+		return true;
+	"><label id="cb-label-md-checkbox-160" for="md-checkbox-160" class="checkbox-label-unchecked"><strong>1 optical 10GbE network interface with an SFP+ cage</strong> for AMC13 event data.</label></div></li>
+</ul>
+<hr>
+</div></div>
+					</body>
+				</html>
+			

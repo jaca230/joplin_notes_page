@@ -1,0 +1,1134 @@
+
+				<!DOCTYPE html>
+				<html>
+					<head>
+						<meta charset="UTF-8">
+						<meta name="viewport" content="width=device-width, initial-scale=1" />
+						<link rel="stylesheet" href="pluginAssets/jsdraw__markdownIt_editDrawingButton/markdownIt.css"><script type="application/javascript" src="pluginAssets/jsdraw__markdownIt_editDrawingButton/markdownIt-content.js"></script><link rel="stylesheet" href="pluginAssets/highlight.js/atom-one-light.css">
+						<title>05/07/2026- 11/07/2026</title>
+					</head>
+					<body>
+						<div class="exported-note"><div class="exported-note-title">05/07/2026- 11/07/2026</div>
+
+<style>
+		/* https://necolas.github.io/normalize.css/ */
+		html{line-height:1.15;-ms-text-size-adjust:100%;-webkit-text-size-adjust:100%}body{margin:0}
+		article,aside,footer,header,nav,section{display:block}h1{font-size:2em;margin:.67em 0}hr{box-sizing:content-box;height:0;overflow:visible}
+		pre{font-family:monospace,monospace;font-size:1em}a{background-color:transparent;-webkit-text-decoration-skip:objects}
+		b,strong{font-weight:bolder}small{font-size:80%}img{border-style:none}
+
+		body {
+			font-size: 15px;
+			color: #32373F;
+			word-wrap: break-word;
+			line-height: 1.6em;
+			background-color: #ffffff;
+			font-family: 'Avenir Next', 'Avenir', 'Arial', sans-serif;
+			padding-bottom: 0px;
+			padding-top: 0px;
+		}
+		kbd {
+			border: 1px solid rgb(220, 220, 220);
+			box-shadow: inset 0 -1px 0 rgb(220, 220, 220);
+			padding: 2px 4px;
+			border-radius: 3px;
+			background-color: rgb(243, 243, 243);
+		}
+
+		:root {
+			--scrollbar-size: 7px;
+		}
+
+		::-webkit-scrollbar {
+			width: var(--scrollbar-size);
+			height: var(--scrollbar-size);
+		}
+		::-webkit-scrollbar-thumb {
+			border-radius: calc(var(--scrollbar-size) / 2);
+		}
+		::-webkit-scrollbar-corner {
+			background: none;
+		}
+		::-webkit-scrollbar-track {
+			border: none;
+		}
+		::-webkit-scrollbar-thumb {
+			background: rgba(50, 55, 63, 0.54); 
+		}
+		::-webkit-scrollbar-track:hover {
+			background: rgba(0, 0, 0, 0.1); 
+		}
+		::-webkit-scrollbar-thumb:hover {
+			background: rgba(50, 55, 63, 0.63); 
+		}
+
+		
+
+		/* Remove top padding and margin from first child so that top of rendered text is aligned to top of text editor text */
+
+		#rendered-md > h1:first-child,
+		#rendered-md > h2:first-child,
+		#rendered-md > h3:first-child,
+		#rendered-md > h4:first-child,
+		#rendered-md > ul:first-child,
+		#rendered-md > ol:first-child,
+		#rendered-md > table:first-child,
+		#rendered-md > blockquote:first-child,
+		#rendered-md > img:first-child,
+		#rendered-md > p:first-child {
+			margin-top: 0;
+			padding-top: 0;
+		}
+		
+		p, h1, h2, h3, h4, h5, h6, ul, table {
+			margin-top: .6em;
+			margin-bottom: 1.35em;
+
+			/*
+				Adds support for RTL text in the note body. It automatically detects the direction using the content.
+				Issue: https://github.com/laurent22/joplin/issues/3991
+			*/
+			unicode-bidi: plaintext;
+		}
+
+		h1, h2, h3, h4, h5, h6, ul, table {
+			margin-bottom: 0.65em;
+		}
+
+		h1, h2, h3, h4, h5, h6 {
+			line-height: 1.5em;
+		}
+		h1 {
+			font-size: 1.5em;
+			font-weight: bold;
+			border-bottom: 1px solid #dddddd;
+			padding-bottom: .3em;
+		}
+		h2 {
+			font-size: 1.3em;
+			font-weight: bold;
+			padding-bottom: .1em; */
+		}
+		h3 {
+			font-size: 1.1em;
+			font-weight: bold;
+		}
+		h4, h5, h6 {
+			font-size: 1em;
+			font-weight: bold;
+		}
+
+		.exported-note-title {
+			font-size: 2em;
+			font-weight: bold;
+			margin-bottom: 0.8em;
+			line-height: 1.5em;
+			padding-bottom: .35em;
+			border-bottom: 1px solid #dddddd;
+		}
+
+		a {
+			color: #155BDA;
+		}
+		ul, ol {
+			padding-left: 0;
+			margin-left: 1.7em;
+		}
+		li {
+			margin-bottom: .4em;
+		}
+		li p {
+			margin-top: 0.2em;
+			margin-bottom: 0;
+		}
+
+		dt {
+			font-weight: bold;
+			margin-bottom: 0.25em;
+		}
+
+		dd {
+			margin-inline-start: 2.5em;
+			margin-bottom: 0.5em;
+		}
+
+		.resource-icon {
+			display: inline-block;
+			position: relative;
+			top: 0.3em;
+			text-decoration: none;
+			width: 1.2em;
+			height: 1.4em;
+			margin-right: 0.4em;
+			background-color:  #155BDA;
+		}
+    /* These icons are obtained from the wonderful ForkAwesome project by copying the src svgs 
+     * into the css classes below.
+     * svgs are obtained from https://github.com/ForkAwesome/Fork-Awesome/tree/master/src/icons/svg
+     * instead of the svg width, height property you must use a viewbox here, 0 0 1536 1792 is typically the actual size of the icon
+     * each line begins with the pre-amble -webkit-mask: url("data:image/svg+xml;utf8,
+     * and of course finishes with ");
+     * to prevent artifacts it is also necessary to include -webkit-mask-repeat: no-repeat;
+     * on the following line
+     * */
+		.fa-joplin {
+			/* Awesome Font file */
+			-webkit-mask: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1536 1792' xmlns='http://www.w3.org/2000/svg'><path d='M373.834 128C168.227 128 0 296.223 0 501.834v788.336C0 1495.778 168.227 1664 373.834 1664h788.336c205.608 0 373.83-168.222 373.83-373.83V501.834C1536 296.224 1367.778 128 1162.17 128zm397.222 205.431h417.424a7.132 7.132 0 0 1 7.132 7.133v132.552c0 4.461-3.619 8.073-8.077 8.073h-57.23c-24.168 0-43.768 19.338-44.284 43.374v2.377h-.017v136.191h-.053l-.466 509.375c-5.02 77.667-39.222 149.056-96.324 201.046-60.28 54.834-141.948 85.017-229.962 85.017-12.45 0-25.208-.61-37.907-1.785-92.157-8.682-181.494-48.601-251.662-112.438-71.99-65.517-117.147-150.03-127.164-238-11.226-98.763 23.42-192.783 95.045-257.937 81.99-74.637 198.185-101.768 316.613-75.704 5.574 1.227 9.55 6.282 9.55 11.997v199.52c-.199 2.625-1.481 6.599-8.183 2.896-.663-.365-1.194-.511-1.653-.531-21.987-10.587-45.159-17.57-68.559-19.916-.38-.04-.757-.124-1.138-.163-.537-.048-1.034-.033-1.556-.075-4.13-.354-8.183-.517-12.203-.58-.87-.011-1.771-.127-2.641-.127-.486 0-.951.05-1.437.057-1.464.011-2.886.115-4.33.163-2.76.102-5.497.211-8.182.448-.273.024-.547.07-.835.097-25.509 2.4-47.864 11.104-65.012 25.47-.954.802-1.974 1.53-2.9 2.36a1.34 1.34 0 0 1-.168.146c-23.96 21.8-34.881 53.872-30.726 90.316 4.62 40.737 26.94 81.156 62.841 113.823 35.908 32.67 80.335 52.977 125.113 57.186 35.118 3.36 66.547-3.919 89.899-20.461a97.255 97.255 0 0 0 9.365-7.501c2.925-2.661 5.569-5.5 8.086-8.416.3-.348.672-.673.975-1.024 8.253-9.864 14.222-21.067 17.996-33.148.639-2.034 1.051-4.148 1.564-6.227.381-1.563.81-3.106 1.112-4.693.555-2.784.923-5.632 1.253-8.49.086-.709.183-1.414.237-2.128.492-4.893.693-9.858.55-14.91h.013V521.623c-2.01-22.626-20.78-40.434-43.928-40.434h-57.23a8.071 8.071 0 0 1-8.077-8.073V340.564a7.132 7.132 0 0 1 7.136-7.133z'/></svg>");
+		}
+		.fa-file-image {
+			-webkit-mask: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1536 1792' xmlns='http://www.w3.org/2000/svg'><path d='M1468 380c37 37 68 111 68 164v1152c0 53-43 96-96 96H96c-53 0-96-43-96-96V96C0 43 43 0 96 0h896c53 0 127 31 164 68zm-444-244v376h376c-6-17-15-34-22-41l-313-313c-7-7-24-16-41-22zm384 1528V640H992c-53 0-96-43-96-96V128H128v1536h1280zm-128-448v320H256v-192l192-192 128 128 384-384zm-832-192c-106 0-192-86-192-192s86-192 192-192 192 86 192 192-86 192-192 192z'/></svg>");
+      -webkit-mask-repeat: no-repeat;
+		}
+		.fa-file-pdf {
+			-webkit-mask: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1536 1792' xmlns='http://www.w3.org/2000/svg'><path d='M1468 380c37 37 68 111 68 164v1152c0 53-43 96-96 96H96c-53 0-96-43-96-96V96C0 43 43 0 96 0h896c53 0 127 31 164 68zm-444-244v376h376c-6-17-15-34-22-41l-313-313c-7-7-24-16-41-22zm384 1528V640H992c-53 0-96-43-96-96V128H128v1536h1280zm-514-593c25 20 53 38 84 56 42-5 81-7 117-7 67 0 152 8 177 49 7 10 13 28 2 52-1 1-2 3-3 4v1c-3 18-18 38-71 38-64 0-161-29-245-73-139 15-285 46-392 83-103 176-182 262-242 262-10 0-19-2-28-7l-24-12c-3-1-4-3-6-5-5-5-9-16-6-36 10-46 64-123 188-188 8-5 18-2 23 6 1 1 2 3 2 4 31-51 67-116 107-197 45-90 80-178 104-262-32-109-42-221-24-287 7-25 22-40 42-40h22c15 0 27 5 35 15 12 14 15 36 9 68-1 3-2 6-4 8 1 3 1 5 1 8v30c-1 63-2 123-14 192 35 105 87 190 146 238zm-576 411c30-14 73-57 137-158-75 58-122 124-137 158zm398-920c-10 28-10 76-2 132 3-16 5-31 7-44 2-17 5-31 7-43 1-3 2-5 4-8-1-1-1-3-2-5-1-18-7-29-13-36 0 2-1 3-1 4zm-124 661c88-35 186-63 284-81-10-8-20-15-29-23-49-43-93-103-127-176-19 61-47 126-83 197-15 28-30 56-45 83zm646-16c-5-5-31-24-140-24 49 18 94 28 124 28 9 0 14 0 18-1 0-1-1-2-2-3z'/></svg>");
+      -webkit-mask-repeat: no-repeat;
+		}
+		.fa-file-word {
+			-webkit-mask: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1536 1792' xmlns='http://www.w3.org/2000/svg'><path d='M1468 380c37 37 68 111 68 164v1152c0 53-43 96-96 96H96c-53 0-96-43-96-96V96C0 43 43 0 96 0h896c53 0 127 31 164 68zm-444-244v376h376c-6-17-15-34-22-41l-313-313c-7-7-24-16-41-22zm384 1528V640H992c-53 0-96-43-96-96V128H128v1536h1280zM233 768v107h70l164 661h159l128-485c5-15 8-30 10-46 1-8 2-16 2-24h4l3 24c3 14 4 30 9 46l128 485h159l164-661h70V768h-300v107h90l-99 438c-4 16-6 33-7 46l-2 21h-4c0-6-2-14-3-21-3-13-5-30-9-46L825 768H711l-144 545c-4 16-5 33-8 46l-4 21h-4l-2-21c-1-13-3-30-7-46l-99-438h90V768H233z'/></svg>");
+      -webkit-mask-repeat: no-repeat;
+		}
+		.fa-file-powerpoint {
+			-webkit-mask: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1536 1792' xmlns='http://www.w3.org/2000/svg'><path d='M1468 380c37 37 68 111 68 164v1152c0 53-43 96-96 96H96c-53 0-96-43-96-96V96C0 43 43 0 96 0h896c53 0 127 31 164 68zm-444-244v376h376c-6-17-15-34-22-41l-313-313c-7-7-24-16-41-22zm384 1528V640H992c-53 0-96-43-96-96V128H128v1536h1280zm-992-234v106h327v-106h-93v-167h137c43 0 82-2 118-15 90-31 146-124 146-233s-54-193-137-228c-38-15-84-19-130-19H416v107h92v555h-92zm353-280H650V882h120c35 0 62 6 83 18 36 21 56 62 56 115 0 56-20 99-62 120-21 10-47 15-78 15z'/></svg>");
+      -webkit-mask-repeat: no-repeat;
+		}
+		.fa-file-excel {
+			-webkit-mask: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1536 1792' xmlns='http://www.w3.org/2000/svg'><path d='M1468 380c37 37 68 111 68 164v1152c0 53-43 96-96 96H96c-53 0-96-43-96-96V96C0 43 43 0 96 0h896c53 0 127 31 164 68zm-444-244v376h376c-6-17-15-34-22-41l-313-313c-7-7-24-16-41-22zm384 1528V640H992c-53 0-96-43-96-96V128H128v1536h1280zm-979-234v106h281v-106h-75l103-161c12-19 18-34 21-34h2c1 4 3 7 5 10 4 8 10 14 17 24l107 161h-76v106h291v-106h-68l-192-273 195-282h67V768H828v107h74l-103 159c-12 19-21 34-21 33h-2c-1-4-3-7-5-10-4-7-9-14-17-23L648 875h76V768H434v107h68l189 272-194 283h-68z'/></svg>");
+      -webkit-mask-repeat: no-repeat;
+		}
+		.fa-file-audio {
+			-webkit-mask: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1536 1792' xmlns='http://www.w3.org/2000/svg'><path d='M1468 380c37 37 68 111 68 164v1152c0 53-43 96-96 96H96c-53 0-96-43-96-96V96C0 43 43 0 96 0h896c53 0 127 31 164 68zm-444-244v376h376c-6-17-15-34-22-41l-313-313c-7-7-24-16-41-22zm384 1528V640H992c-53 0-96-43-96-96V128H128v1536h1280zM620 850c12 5 20 17 20 30v544c0 13-8 25-20 30-4 1-8 2-12 2-8 0-16-3-23-9l-166-167H288c-18 0-32-14-32-32v-192c0-18 14-32 32-32h131l166-167c10-9 23-12 35-7zm417 689c19 0 37-8 50-24 83-102 129-231 129-363s-46-261-129-363c-22-28-63-32-90-10-28 23-32 63-9 91 65 80 100 178 100 282s-35 202-100 282c-23 28-19 68 9 90 12 10 26 15 40 15zm-211-148c17 0 34-7 47-20 56-60 87-137 87-219s-31-159-87-219c-24-26-65-27-91-3-25 24-27 65-2 91 33 36 52 82 52 131s-19 95-52 131c-25 26-23 67 2 91 13 11 29 17 44 17z'/></svg>");
+      -webkit-mask-repeat: no-repeat;
+		}
+		.fa-file-video {
+			-webkit-mask: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1536 1792' xmlns='http://www.w3.org/2000/svg'><path d='M1468 380c37 37 68 111 68 164v1152c0 53-43 96-96 96H96c-53 0-96-43-96-96V96C0 43 43 0 96 0h896c53 0 127 31 164 68zm-444-244v376h376c-6-17-15-34-22-41l-313-313c-7-7-24-16-41-22zm384 1528V640H992c-53 0-96-43-96-96V128H128v1536h1280zM768 768c70 0 128 58 128 128v384c0 70-58 128-128 128H384c-70 0-128-58-128-128V896c0-70 58-128 128-128h384zm492 2c12 5 20 17 20 30v576c0 13-8 25-20 30-4 1-8 2-12 2-8 0-17-3-23-9l-265-266v-90l265-266c6-6 15-9 23-9 4 0 8 1 12 2z'/></svg>");
+      -webkit-mask-repeat: no-repeat;
+		}
+		.fa-file-archive {
+			-webkit-mask: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1536 1792' xmlns='http://www.w3.org/2000/svg'><path d='M640 384V256H512v128h128zm128 128V384H640v128h128zM640 640V512H512v128h128zm128 128V640H640v128h128zm700-388c37 37 68 111 68 164v1152c0 53-43 96-96 96H96c-53 0-96-43-96-96V96C0 43 43 0 96 0h896c53 0 127 31 164 68zm-444-244v376h376c-6-17-15-34-22-41l-313-313c-7-7-24-16-41-22zm384 1528V640H992c-53 0-96-43-96-96V128H768v128H640V128H128v1536h1280zM781 943c85 287 107 349 107 349 5 17 8 34 8 52 0 111-108 192-256 192s-256-81-256-192c0-18 3-35 8-52 0 0 21-62 120-396V768h128v128h79c29 0 54 19 62 47zm-141 465c71 0 128-29 128-64s-57-64-128-64-128 29-128 64 57 64 128 64z'/></svg>");
+      -webkit-mask-repeat: no-repeat;
+		}
+		.fa-file-code {
+			-webkit-mask: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1536 1792' xmlns='http://www.w3.org/2000/svg'><path d='M1468 380c37 37 68 111 68 164v1152c0 53-43 96-96 96H96c-53 0-96-43-96-96V96C0 43 43 0 96 0h896c53 0 127 31 164 68zm-444-244v376h376c-6-17-15-34-22-41l-313-313c-7-7-24-16-41-22zm384 1528V640H992c-53 0-96-43-96-96V128H128v1536h1280zM480 768c11-14 31-17 45-6l51 38c14 11 17 31 6 45l-182 243 182 243c11 14 8 34-6 45l-51 38c-14 11-34 8-45-6l-226-301c-8-11-8-27 0-38zm802 301c8 11 8 27 0 38l-226 301c-11 14-31 17-45 6l-51-38c-14-11-17-31-6-45l182-243-182-243c-11-14-8-34 6-45l51-38c14-11 34-8 45 6zm-620 461c-18-3-29-20-26-37l138-831c3-18 20-29 37-26l63 10c18 3 29 20 26 37l-138 831c-3 18-20 29-37 26z'/></svg>");
+      -webkit-mask-repeat: no-repeat;
+		}
+		.fa-file-alt, .fa-file-csv {
+      /* fork-awesome doesn't have csv so we use the text icon */
+			-webkit-mask: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1536 1792' xmlns='http://www.w3.org/2000/svg'><path d='M1468 380c37 37 68 111 68 164v1152c0 53-43 96-96 96H96c-53 0-96-43-96-96V96C0 43 43 0 96 0h896c53 0 127 31 164 68zm-444-244v376h376c-6-17-15-34-22-41l-313-313c-7-7-24-16-41-22zm384 1528V640H992c-53 0-96-43-96-96V128H128v1536h1280zM384 800c0-18 14-32 32-32h704c18 0 32 14 32 32v64c0 18-14 32-32 32H416c-18 0-32-14-32-32v-64zm736 224c18 0 32 14 32 32v64c0 18-14 32-32 32H416c-18 0-32-14-32-32v-64c0-18 14-32 32-32h704zm0 256c18 0 32 14 32 32v64c0 18-14 32-32 32H416c-18 0-32-14-32-32v-64c0-18 14-32 32-32h704z'/></svg>");
+      -webkit-mask-repeat: no-repeat;
+		}
+		.fa-file {
+			-webkit-mask: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1536 1792' xmlns='http://www.w3.org/2000/svg'><path d='M1468 380c37 37 68 111 68 164v1152c0 53-43 96-96 96H96c-53 0-96-43-96-96V96C0 43 43 0 96 0h896c53 0 127 31 164 68zm-444-244v376h376c-6-17-15-34-22-41l-313-313c-7-7-24-16-41-22zm384 1528V640H992c-53 0-96-43-96-96V128H128v1536h1280z'/></svg>");
+      -webkit-mask-repeat: no-repeat;
+		}
+		blockquote {
+			border-left: 4px solid rgb(220, 220, 220);
+			padding-left: 1.2em;
+			margin-left: 0;
+			opacity: 0.7;
+		}
+
+		.jop-tinymce table,
+		table {
+			text-align: left;
+			border-collapse: collapse;
+			border: 1px solid rgb(220, 220, 220);
+			background-color: #ffffff;
+		}
+
+		.jop-tinymce table td, .jop-tinymce table th,
+		table td, th {
+			text-align: left;
+			padding: .5em 1em .5em 1em;
+			font-size: 15;
+			color: #32373F;
+			font-family: 'Avenir Next', 'Avenir', 'Arial', sans-serif;
+		}
+
+		.jop-tinymce table td,
+		table td {
+			border: 1px solid rgb(220, 220, 220);
+		}
+
+		.jop-tinymce table th,
+		table th {
+			border: 1px solid rgb(220, 220, 220);
+			border-bottom: 2px solid rgb(220, 220, 220);
+			background-color: rgb(247, 247, 247);
+		}
+
+		.jop-tinymce table tr:nth-child(even),
+		table:has(thead) tr:nth-child(even) {
+			background-color: rgb(247, 247, 247);
+		}
+
+		.jop-tinymce table tr:hover,
+		table tr:hover {
+			background-color: #e5e5e5;
+		}
+
+		hr {
+			border: none;
+			border-bottom: 2px solid #dddddd;
+		}
+		img {
+			max-width: 100%;
+			height: auto;
+		}
+		
+		.inline-code,
+		.mce-content-body code {
+			border: 1px solid rgb(220, 220, 220);
+			background-color: rgb(243, 243, 243);
+			padding-right: .2em;
+			padding-left: .2em;
+			border-radius: .25em;
+			color: rgb(0,0,0);
+			font-size: .9em;
+		}
+
+		.highlighted-keyword {
+			background-color: #F3B717;
+			color: black;
+		}
+
+		
+	.not-loaded-resource img {
+		width: 1.15em;
+		height: 1.15em;
+		background: white;
+		padding: 2px !important;
+		border-radius: 2px;
+		box-shadow: 0 1px 3px #000000aa;
+	}
+
+	a.not-loaded-resource img {
+		margin-right: .2em;
+	}
+
+	a.not-loaded-resource {
+		display: flex;
+		flex-direction: row;
+		align-items: center;
+	}
+
+
+		.md-checkbox input[type=checkbox]:checked {
+			opacity: 0.7;
+		}
+
+		.jop-tinymce ul.joplin-checklist .checked,
+		.md-checkbox .checkbox-label-checked {
+			opacity: 0.5;
+		}
+
+		.exported-note {
+			padding: 1em;
+		}
+
+		.joplin-editable .joplin-source {
+			display: none;
+		}
+
+		mark {
+			background: #F7D26E;
+			color: black;
+		}
+
+		/* =============================================== */
+		/* For TinyMCE */
+		/* =============================================== */
+
+		.mce-content-body {
+			/* Note: we give a bit more padding at the bottom, to allow scrolling past the end of the document */
+			padding: 5px 10px 10em 0;
+		}
+
+		/*
+		.mce-content-body code {
+			background-color: transparent;
+		}
+		*/
+
+		.mce-content-body [data-mce-selected=inline-boundary] {
+			background-color: transparent;
+		}
+
+		.mce-content-body .joplin-editable {
+			cursor: pointer !important;
+		}
+
+		.mce-content-body.mce-content-readonly {
+			opacity: 0.5;
+		}
+
+		/* We need that to make sure click events have the A has a target */
+		.katex a span {
+			pointer-events: none;
+		}
+
+		.media-player {
+			width: 100%;
+			margin-top: 10px;
+		}
+
+		.media-player.media-pdf {
+			min-height: 35rem;
+			width: 100%;
+			max-width: 1000px;
+			margin: 0;
+			border: 0;
+			display: block;
+		}
+
+		/* Clear the CODE style if the element is within a joplin-editable block */
+		.mce-content-body .joplin-editable code {
+			border: none;
+			background: none;
+			padding: 0;
+			color: inherit;
+			font-size: inherit;
+		}
+
+		/* To make code blocks horizontally scrollable */
+		/* https://github.com/laurent22/joplin/issues/5740 */
+		pre.hljs {
+			overflow-x: auto;
+		}
+
+		.joplin-table-wrapper{
+			overflow-x: auto;
+			overflow-y: hidden;
+		}
+
+		/* =============================================== */
+		/* For TinyMCE */
+		/* =============================================== */
+
+		@media print {
+			body {
+				height: auto !important;
+			}
+
+			pre {
+				white-space: pre-wrap;
+			}
+
+			.code, .inline-code {
+				border: 1px solid #CBCBCB;
+			}
+
+			#joplin-container-content {
+				/* The height of the content is set dynamically by JavaScript (in updateBodyHeight) to go
+				   around various issues related to scrolling. However when printing we don't want this
+				   fixed size as that would crop the content. So we set it to auto here. "important" is
+				   needed to override the style set by JavaScript at the element-level. */
+				height: auto !important;
+			}
+		}
+	
+
+				.joplin-frontmatter-rendered {
+					margin-bottom: 1em;
+				}
+				.joplin-frontmatter-rendered pre.hljs {
+					margin: 0;
+					border-radius: 0;
+					white-space: pre-wrap;
+					word-break: break-word;
+				}
+				.joplin-frontmatter-marker {
+					margin: 0;
+					border: none;
+					border-top: 2px solid var(--joplin-divider-color, #ccc);
+				}
+			
+
+				/*
+					FOR THE MARKDOWN EDITOR
+				*/
+
+				/* Remove the indentation from the checkboxes at the root of the document
+				   (otherwise they are too far right), but keep it for their children to allow
+				   nested lists. Make sure this value matches the UL margin. */
+
+				li.md-checkbox {
+					list-style-type: none;
+				}
+
+				li.md-checkbox input[type=checkbox] {
+					margin-left: -1.71em;
+					margin-right: 0.7em;
+					position: relative;
+					top: 1px;
+				}
+				
+				ul.joplin-checklist {
+					list-style:none;
+				}
+
+				/*
+					FOR THE RICH TEXT EDITOR
+				*/
+
+				ul.joplin-checklist li::before {
+					content:"\f14a";
+					font-family:"Font Awesome 5 Free";
+					background-size: 16px 16px;
+					pointer-events: all;
+					cursor: pointer;
+					width: 1em;
+					height: 1em;
+					margin-left: -1.3em;
+					position: absolute;
+					color: #32373F;
+				}
+
+				.joplin-checklist li:not(.checked)::before {
+					content:"\f0c8";
+				}
+
+				.abc-notation-block svg {
+					background-color: white;
+				}
+				.joplin-abc-notation-rendered {
+					overflow-x: auto !important;
+					overflow-y: hidden;
+				}
+				@media print {
+					.joplin-abc-notation-rendered {
+						overflow: visible !important;
+					}
+
+					.joplin-abc-notation-rendered svg {
+						max-width: 100% !important;
+						height: auto !important;
+					}
+				}
+			
+.mermaid { width: 640px; }
+pre.mermaid[data-processed=true] { white-space: unset; }
+.mermaid-export-graph {
+					opacity: 0;
+					height: 0;
+					z-index: 1;
+					position: relative;
+				} 
+				.joplin-editable:hover .mermaid-export-graph,
+				.joplin-editable .mermaid-export-graph:has(:focus-visible) {
+					opacity: 1;
+				}
+				.mermaid-export-graph > button:hover {
+					background-color: #CBDAF1 !important;
+				}
+
+				.joplin-youtube-player-rendered {
+					width: 100%;
+					max-width: 100%;
+				}
+				.joplin-youtube-player-rendered iframe {
+					width: 100%;
+					aspect-ratio: 16 / 9;
+				}
+			</style><div id="rendered-md"><h2 id="06072026-1608">06/07/2026 16:08</h2>
+<p>For some reason, upon re-visiting I can no longer see events even using the rust backend roi capture:</p>
+<div class="joplin-editable"><pre class="joplin-source" hidden data-joplin-language="" data-joplin-source-open="```&#10;" data-joplin-source-close="&#10;```">Python executable: /home/pioneer/packages/software/nalu_board_controller/.artifacts/naluexamples/.venv-0.36.1/bin/python
+Python version   : 3.11.0rc1
+naludaq         : 0.36.1
+naludaq-rs      : 0.2.13
+naluconfigs     : 18.0.1
+naluacq         : 0.4.11
+numpy           : 2.4.1
+matplotlib      : 3.11.0
+Pinging 192.168.1.59 before connect_udp() to refresh ARP/MAC state...
+Waiting 1.0s after connect_udp() for the firmware IP configuration block to settle...
+Waiting for board 192.168.1.59 to respond to ping again...
+startup_board attempt 1/10: begin
+startup_board attempt 1/10: result=False
+startup_board attempt 1/10: pinging board before retry
+startup_board attempt 1/10: ping result=False
+startup_board attempt 2/10: begin
+startup_board attempt 2/10: result=False
+startup_board attempt 2/10: pinging board before retry
+startup_board attempt 2/10: ping result=False
+startup_board attempt 3/10: begin
+startup_board attempt 3/10: result=False
+startup_board attempt 3/10: pinging board before retry
+startup_board attempt 3/10: ping result=False
+startup_board attempt 4/10: begin
+startup_board attempt 4/10: result=False
+startup_board attempt 4/10: pinging board before retry
+startup_board attempt 4/10: ping result=False
+startup_board attempt 5/10: begin
+startup_board attempt 5/10: result=True
+startup_board attempt 5/10: success, leaving retry loop
+Board firmware version: 959
+Events in acquisition: 0
+2026-07-06T20:07:44.762500Z  INFO ThreadId(06) shutdown: src/web_api/config.rs:48: Shutting down server... state=ServerState { root: &quot;/home/pioneer/packages/software/nalu_board_controller/.artifacts/nalu_examples_udp_scripts/roi_tests/server&quot;, workers: Workers { connection: ConnectionWorker { command_rx: Receiver, response_tx: Sender, from_board_tx: Sender, response_handler: WorkerResponseHandler { responses: RwLock { data: {} }, tx: Sender, rx: Receiver, timeout: 5s } }, package: PackageWorker { command_rx: Receiver, response_tx: Sender, events_tx: Sender, answers_tx: Sender, data_rx: Receiver, response_handler: WorkerResponseHandler { responses: RwLock { data: {} }, tx: Sender, rx: Receiver, timeout: 5s } }, storage: StorageWorker { root: &quot;/home/pioneer/packages/software/nalu_board_controller/.artifacts/nalu_examples_udp_scripts/roi_tests/server&quot;, command_rx: Receiver, response_tx: Sender, events_rx: Receiver, response_handler: WorkerResponseHandler { responses: RwLock { data: {} }, tx: Sender, rx: Receiver, timeout: 5s } }, answer: AnswerWorker { answers_rx: Receiver, answers: Answers { answers: RwLock { data: BoundedHashMap { capacity: 128, map: {0: [178, 240, 0, 0, 202, 254]}, order: [0] } } } } } }
+2026-07-06T20:07:44.762551Z DEBUG ThreadId(20) run:run_packager_task_controller: src/workers/packager.rs:234: Trying to stop package worker
+2026-07-06T20:07:44.762562Z DEBUG ThreadId(20) run:run_storager_task_controller: src/workers/storager.rs:209: Stopping storage worker
+pioneer@pioneer-MS-7D41:~/packages/software/nalu_board_controller/.artifacts/nalu_examples_udp_scripts/roi_tests$</pre><pre class="hljs"><code>Python executable: /home/pioneer/packages/software/nalu_board_controller/.artifacts/naluexamples/.venv-0.36.1/bin/python
+Python version   : 3.11.0rc1
+naludaq         : 0.36.1
+naludaq-rs      : 0.2.13
+naluconfigs     : 18.0.1
+naluacq         : 0.4.11
+numpy           : 2.4.1
+matplotlib      : 3.11.0
+Pinging 192.168.1.59 before connect_udp() to refresh ARP/MAC state...
+Waiting 1.0s after connect_udp() for the firmware IP configuration block to settle...
+Waiting for board 192.168.1.59 to respond to ping again...
+startup_board attempt 1/10: begin
+startup_board attempt 1/10: result=False
+startup_board attempt 1/10: pinging board before retry
+startup_board attempt 1/10: ping result=False
+startup_board attempt 2/10: begin
+startup_board attempt 2/10: result=False
+startup_board attempt 2/10: pinging board before retry
+startup_board attempt 2/10: ping result=False
+startup_board attempt 3/10: begin
+startup_board attempt 3/10: result=False
+startup_board attempt 3/10: pinging board before retry
+startup_board attempt 3/10: ping result=False
+startup_board attempt 4/10: begin
+startup_board attempt 4/10: result=False
+startup_board attempt 4/10: pinging board before retry
+startup_board attempt 4/10: ping result=False
+startup_board attempt 5/10: begin
+startup_board attempt 5/10: result=True
+startup_board attempt 5/10: success, leaving retry loop
+Board firmware version: 959
+Events in acquisition: 0
+2026-07-06T20:07:44.762500Z  INFO ThreadId(06) shutdown: src/web_api/config.rs:48: Shutting down server... state=ServerState { root: &quot;/home/pioneer/packages/software/nalu_board_controller/.artifacts/nalu_examples_udp_scripts/roi_tests/server&quot;, workers: Workers { connection: ConnectionWorker { command_rx: Receiver, response_tx: Sender, from_board_tx: Sender, response_handler: WorkerResponseHandler { responses: RwLock { data: {} }, tx: Sender, rx: Receiver, timeout: 5s } }, package: PackageWorker { command_rx: Receiver, response_tx: Sender, events_tx: Sender, answers_tx: Sender, data_rx: Receiver, response_handler: WorkerResponseHandler { responses: RwLock { data: {} }, tx: Sender, rx: Receiver, timeout: 5s } }, storage: StorageWorker { root: &quot;/home/pioneer/packages/software/nalu_board_controller/.artifacts/nalu_examples_udp_scripts/roi_tests/server&quot;, command_rx: Receiver, response_tx: Sender, events_rx: Receiver, response_handler: WorkerResponseHandler { responses: RwLock { data: {} }, tx: Sender, rx: Receiver, timeout: 5s } }, answer: AnswerWorker { answers_rx: Receiver, answers: Answers { answers: RwLock { data: BoundedHashMap { capacity: 128, map: {0: [178, 240, 0, 0, 202, 254]}, order: [0] } } } } } }
+2026-07-06T20:07:44.762551Z DEBUG ThreadId(20) run:run_packager_task_controller: src/workers/packager.rs:234: Trying to stop package worker
+2026-07-06T20:07:44.762562Z DEBUG ThreadId(20) run:run_storager_task_controller: src/workers/storager.rs:209: Stopping storage worker
+pioneer@pioneer-MS-7D41:~/packages/software/nalu_board_controller/.artifacts/nalu_examples_udp_scripts/roi_tests$</code></pre></div>
+<p>I have to go to the lab to ensure the signal is connected (but I'm pretty sure it is),</p>
+<hr>
+<h2 id="06072026-1820">06/07/2026 18:20</h2>
+<p>While trying Alvin's custom firmware solution for HDSoC ROI mode, I was finding I wasn't seeing external triggers when using the UDP scripts. But then I did not specify a target port, and I noticed I started seeing packets again:</p>
+<div class="joplin-editable"><pre class="joplin-source" data-joplin-language="" data-joplin-source-close="
+```" data-joplin-source-open="```
+">pioneer@pioneer-MS-7D41:~/packages/software/nalu_board_controller/apps/examples/packet_listener/scripts$ sudo tcpdump -ni enp3s0 'udp port 4660 or udp port 12345 or udp port 4662'
+...
+
+18:19:47.830895 IP 192.168.1.59.4660 &gt; 192.168.1.1.4660: UDP, length 1040
+18:19:47.830896 IP 192.168.1.59.4660 &gt; 192.168.1.1.4660: UDP, length 1040
+18:19:47.830916 IP 192.168.1.59.4660 &gt; 192.168.1.1.4660: UDP, length 1040
+18:19:47.830916 IP 192.168.1.59.4660 &gt; 192.168.1.1.4660: UDP, length 1040
+18:19:47.830917 IP 192.168.1.59.4660 &gt; 192.168.1.1.4660: UDP, length 1040
+
+...
+</pre><pre class="hljs"><code>pioneer@pioneer-MS-<span class="hljs-number">7</span>D41:~/packages/software/nalu_board_controller/apps/examples/packet_listener/scripts$ sudo tcpdump -ni enp3s0 'udp port <span class="hljs-number">4660</span> or udp port <span class="hljs-number">12345</span> or udp port <span class="hljs-number">4662</span>'
+...
+
+<span class="hljs-number">18</span>:<span class="hljs-number">19</span>:<span class="hljs-number">47.830895</span> IP <span class="hljs-number">192.168.1.59</span>.<span class="hljs-number">4660</span> &gt; <span class="hljs-number">192.168.1.1</span>.<span class="hljs-number">4660</span>: UDP, length <span class="hljs-number">1040</span>
+<span class="hljs-number">18</span>:<span class="hljs-number">19</span>:<span class="hljs-number">47.830896</span> IP <span class="hljs-number">192.168.1.59</span>.<span class="hljs-number">4660</span> &gt; <span class="hljs-number">192.168.1.1</span>.<span class="hljs-number">4660</span>: UDP, length <span class="hljs-number">1040</span>
+<span class="hljs-number">18</span>:<span class="hljs-number">19</span>:<span class="hljs-number">47.830916</span> IP <span class="hljs-number">192.168.1.59</span>.<span class="hljs-number">4660</span> &gt; <span class="hljs-number">192.168.1.1</span>.<span class="hljs-number">4660</span>: UDP, length <span class="hljs-number">1040</span>
+<span class="hljs-number">18</span>:<span class="hljs-number">19</span>:<span class="hljs-number">47.830916</span> IP <span class="hljs-number">192.168.1.59</span>.<span class="hljs-number">4660</span> &gt; <span class="hljs-number">192.168.1.1</span>.<span class="hljs-number">4660</span>: UDP, length <span class="hljs-number">1040</span>
+<span class="hljs-number">18</span>:<span class="hljs-number">19</span>:<span class="hljs-number">47.830917</span> IP <span class="hljs-number">192.168.1.59</span>.<span class="hljs-number">4660</span> &gt; <span class="hljs-number">192.168.1.1</span>.<span class="hljs-number">4660</span>: UDP, length <span class="hljs-number">1040</span>
+
+...
+</code></pre></div>
+<p>When running a script that attempts to copy over the setup used in the ROI script, but use a self trigger instead:</p>
+<div class="joplin-editable"><pre class="joplin-source" data-joplin-language="" data-joplin-source-close="
+```" data-joplin-source-open="```
+">pioneer@pioneer-MS-7D41:~/packages/software/nalu_board_controller/.artifacts/nalu_examples_udp_scripts/firmware_959_udp$ ./run_scripts.sh
+=== INIT BOARD ===
+D3XX import failed: Support for USB 3 on Linux is unavailable
+Python executable: /home/pioneer/packages/software/nalu_board_controller/.artifacts/naluexamples/.venv-0.36.1/bin/python
+Using naludaq 0.36.1 from /home/pioneer/packages/software/nalu_board_controller/.artifacts/naluexamples/.venv-0.36.1/lib/python3.11/site-packages/naludaq/__init__.py
+Pinging 192.168.1.59 before connecting to refresh ARP/MAC state...
+Waiting 3.0s after get_udp_connection() for the firmware IP configuration block to settle...
+Waiting for board 192.168.1.59 to respond to ping again...
+startup_board attempt 1/10: begin
+startup_board attempt 1/10: result=False
+startup_board attempt 1/10: pinging board before retry
+startup_board attempt 1/10: ping result=False
+startup_board attempt 2/10: begin
+startup_board attempt 2/10: result=False
+startup_board attempt 2/10: pinging board before retry
+startup_board attempt 2/10: ping result=False
+startup_board attempt 3/10: begin
+startup_board attempt 3/10: result=False
+startup_board attempt 3/10: pinging board before retry
+startup_board attempt 3/10: ping result=True
+startup_board attempt 4/10: begin
+startup_board attempt 4/10: result=True
+startup_board attempt 4/10: success, leaving retry loop
+Board firmware version: 959
+=== START CAPTURE ===
+Target-port override disabled: board will keep receiver at 192.168.1.1:4660
+D3XX import failed: Support for USB 3 on Linux is unavailable
+Python executable: /home/pioneer/packages/software/nalu_board_controller/.artifacts/naluexamples/.venv-0.36.1/bin/python
+Using naludaq 0.36.1 from /home/pioneer/packages/software/nalu_board_controller/.artifacts/naluexamples/.venv-0.36.1/lib/python3.11/site-packages/naludaq/__init__.py
+Pinging 192.168.1.59 before get_udp_connection() to refresh ARP/MAC state...
+Waiting 3.0s after get_udp_connection() for the firmware IP configuration block to settle...
+Waiting for board 192.168.1.59 to respond to ping again...
+Board firmware version: 0
+Starting local/direct UDP capture session after explicit board init.
+Applied firmware_959_udp local trigger setup: values=[1,..., ch1=240], low_refs=5/5, high_refs=11/11, tsel=on, edges=rising
+Applied firmware_959_udp local readout setup: window=(24, 50, 33), enabled_channels=[0, 1, 2, 3], readoutchannels_register=57
+Local/direct readout started.
+=== WAIT 5s ===
+=== STOP CAPTURE ===
+D3XX import failed: Support for USB 3 on Linux is unavailable
+Python executable: /home/pioneer/packages/software/nalu_board_controller/.artifacts/naluexamples/.venv-0.36.1/bin/python
+Using naludaq 0.36.1 from /home/pioneer/packages/software/nalu_board_controller/.artifacts/naluexamples/.venv-0.36.1/lib/python3.11/site-packages/naludaq/__init__.py
+Pinging 192.168.1.59 before get_udp_connection() to refresh ARP/MAC state...
+Waiting 3.0s after get_udp_connection() for the firmware IP configuration block to settle...
+Waiting for board 192.168.1.59 to respond to ping again...
+Board firmware version: 959
+Local/direct readout stopped.</pre><pre class="hljs"><code>pioneer@pioneer-MS-7D41:~/packages/software/nalu_board_controller/.artifacts/nalu_examples_udp_scripts/firmware_959_udp$ ./run_scripts.sh
+=== INIT BOARD ===
+D3XX import failed: Support for USB 3 on Linux is unavailable
+Python executable: /home/pioneer/packages/software/nalu_board_controller/.artifacts/naluexamples/.venv-0.36.1/bin/python
+Using naludaq 0.36.1 from /home/pioneer/packages/software/nalu_board_controller/.artifacts/naluexamples/.venv-0.36.1/lib/python3.11/site-packages/naludaq/__init__.py
+Pinging 192.168.1.59 before connecting to refresh ARP/MAC state...
+Waiting 3.0s after get_udp_connection() for the firmware IP configuration block to settle...
+Waiting for board 192.168.1.59 to respond to ping again...
+startup_board attempt 1/10: begin
+startup_board attempt 1/10: result=False
+startup_board attempt 1/10: pinging board before retry
+startup_board attempt 1/10: ping result=False
+startup_board attempt 2/10: begin
+startup_board attempt 2/10: result=False
+startup_board attempt 2/10: pinging board before retry
+startup_board attempt 2/10: ping result=False
+startup_board attempt 3/10: begin
+startup_board attempt 3/10: result=False
+startup_board attempt 3/10: pinging board before retry
+startup_board attempt 3/10: ping result=True
+startup_board attempt 4/10: begin
+startup_board attempt 4/10: result=True
+startup_board attempt 4/10: success, leaving retry loop
+Board firmware version: 959
+=== START CAPTURE ===
+Target-port override disabled: board will keep receiver at 192.168.1.1:4660
+D3XX import failed: Support for USB 3 on Linux is unavailable
+Python executable: /home/pioneer/packages/software/nalu_board_controller/.artifacts/naluexamples/.venv-0.36.1/bin/python
+Using naludaq 0.36.1 from /home/pioneer/packages/software/nalu_board_controller/.artifacts/naluexamples/.venv-0.36.1/lib/python3.11/site-packages/naludaq/__init__.py
+Pinging 192.168.1.59 before get_udp_connection() to refresh ARP/MAC state...
+Waiting 3.0s after get_udp_connection() for the firmware IP configuration block to settle...
+Waiting for board 192.168.1.59 to respond to ping again...
+Board firmware version: 0
+Starting local/direct UDP capture session after explicit board init.
+Applied firmware_959_udp local trigger setup: values=[1,..., ch1=240], low_refs=5/5, high_refs=11/11, tsel=on, edges=rising
+Applied firmware_959_udp local readout setup: window=(24, 50, 33), enabled_channels=[0, 1, 2, 3], readoutchannels_register=57
+Local/direct readout started.
+=== WAIT 5s ===
+=== STOP CAPTURE ===
+D3XX import failed: Support for USB 3 on Linux is unavailable
+Python executable: /home/pioneer/packages/software/nalu_board_controller/.artifacts/naluexamples/.venv-0.36.1/bin/python
+Using naludaq 0.36.1 from /home/pioneer/packages/software/nalu_board_controller/.artifacts/naluexamples/.venv-0.36.1/lib/python3.11/site-packages/naludaq/__init__.py
+Pinging 192.168.1.59 before get_udp_connection() to refresh ARP/MAC state...
+Waiting 3.0s after get_udp_connection() for the firmware IP configuration block to settle...
+Waiting for board 192.168.1.59 to respond to ping again...
+Board firmware version: 959
+Local/direct readout stopped.</code></pre></div>
+
+<h2 id="10072026-1936">10/07/2026 19:36</h2>
+<p>TRIUMF's DAQ teststand seems to be having some problems, particularly:</p>
+<div class="joplin-editable"><pre class="joplin-source" hidden data-joplin-language="" data-joplin-source-open="```&#10;" data-joplin-source-close="&#10;```">WFD Begin of run success!
+TTC ASYNC FROM ODB: 0
+         prescale factor: 100
+TTC SELF TRIGGERING FROM ODB: 0
+Set muon fill emulation to off
+FC7 Begin of run success!
+Retrieve AMC13 status success!
+AMC13 statuses correct!
+TCP thread BOR success!
+10-07-26 16:10:13.314899 [140349856840576] ERROR - No branch found with ID-path &quot;TTC.FEOVFLW_100&quot; from node &quot;TOP&quot; (partial match for node &quot;TTC&quot;)
+Caught Exception
+setRegister(536): uHAL Exception: No branch found with ID-path &quot;TTC.FEOVFLW_100&quot; from node &quot;TOP&quot; (partial match for node &quot;TTC&quot;)
+
+10-07-26 16:10:14.315003 [140349856840576] ERROR - No branch found with ID-path &quot;TTC.FEOVFLW_100&quot; from node &quot;TOP&quot; (partial match for node &quot;TTC&quot;)
+Caught Exception
+setRegister(536): uHAL Exception: No branch found with ID-path &quot;TTC.FEOVFLW_100&quot; from node &quot;TOP&quot; (partial match for node &quot;TTC&quot;)
+
+10-07-26 16:10:15.315112 [140349856840576] ERROR - No branch found with ID-path &quot;TTC.FEOVFLW_100&quot; from node &quot;TOP&quot; (partial match for node &quot;TTC&quot;)
+Caught Exception
+setRegister(536): uHAL Exception: No branch found with ID-path &quot;TTC.FEOVFLW_100&quot; from node &quot;TOP&quot; (partial match for node &quot;TTC&quot;)
+
+GPU thread BOR success!
+Started run 29
+[AMC13100,ERROR] [tcp_thread.cxx:1107:tcp_thread.cxx,ERROR] Error when reading from socket, fd 52. Read 0 bytes vs 8, for 1 times
+[AMC13100,ERROR] [tcp_thread.cxx:1108:tcp_thread.cxx,ERROR] read header, header size [bytes] 4096, header[0] 0x0000000000000000, BODdelimiter 0x4000000000000000, BODmask 0xe000000000000000 Event number 1
+[AMC13100,ERROR] [tcp_thread.cxx:1112:tcp_thread.cxx,ERROR] Error when reading from socket, fd 52. Read 0 bytes vs 8
+[AMC13100,ERROR] [tcp_thread.cxx:1113:tcp_thread.cxx,ERROR] read header, header size [bytes] 4096, header[0] 0x0000000000000000, BODdelimiter 0x4000000000000000, BODmask 0xe000000000000000 Event number 1
+[AMC13100,ERROR] [tcp_thread.cxx:687:tcp_thread.cxx,ERROR] tcp_thread: break the tcp thread loop becuase of a reading error -1
+�`�/Common/Status color&quot; passed to db_create_key_wlocked: invalid unicode UTF-8 encoding����
+[AMC13100,TALK] Warning: DAQ | AMC13100 Read Error. Stop run!
+tcp_thread(801): Start freeing memory
+tcp_thread(803): done header free()
+tcp_thread(805): done amc13info free()
+tcp_thread(807): done data free()
+tcp_thread(809): done tail free()
+index, frontendIndex: 100, 100
+   id, type, enabled: 1, WFD, 1
+   id, type, enabled: 2, WFD, 1
+   id, type, enabled: 3, WFD, 1
+   id, type, enabled: 4, WFD, 0
+   id, type, enabled: 5, WFD, 1
+   id, type, enabled: 6, WFD, 1
+   id, type, enabled: 8, FC7, 1
+   id, type, enabled: 9, WFD, 0
+   id, type, enabled: 10, WFD, 1
+   id, type, enabled: 11, WFD, 1
+   id, type, enabled: 12, WFD, 1
+--&gt; entering setMasterRegister to write 0 to node CBUF.ACQUIRE &lt;--: success
+--&gt; entering setMasterRegister to write 0 to node CBUF.ACQUIRE &lt;--: success
+--&gt; entering setMasterRegister to write 0 to node CBUF.ACQUIRE &lt;--: success
+--&gt; entering setMasterRegister to write 0 to node CBUF.ACQUIRE &lt;--: success
+--&gt; entering setMasterRegister to write 0 to node CBUF.ACQUIRE &lt;--: success
+--&gt; entering setMasterRegister to write 0 to node CBUF.ACQUIRE &lt;--: success
+--&gt; entering setMasterRegister to write 0 to node CBUF.ACQUIRE &lt;--: success
+--&gt; entering setMasterRegister to write 0 to node CBUF.ACQUIRE &lt;--: success
+Run stopped
+</pre><pre class="hljs"><code>WFD Begin of run success!
+TTC ASYNC FROM ODB: 0
+         prescale factor: 100
+TTC SELF TRIGGERING FROM ODB: 0
+Set muon fill emulation to off
+FC7 Begin of run success!
+Retrieve AMC13 status success!
+AMC13 statuses correct!
+TCP thread BOR success!
+10-07-26 16:10:13.314899 [140349856840576] ERROR - No branch found with ID-path &quot;TTC.FEOVFLW_100&quot; from node &quot;TOP&quot; (partial match for node &quot;TTC&quot;)
+Caught Exception
+setRegister(536): uHAL Exception: No branch found with ID-path &quot;TTC.FEOVFLW_100&quot; from node &quot;TOP&quot; (partial match for node &quot;TTC&quot;)
+
+10-07-26 16:10:14.315003 [140349856840576] ERROR - No branch found with ID-path &quot;TTC.FEOVFLW_100&quot; from node &quot;TOP&quot; (partial match for node &quot;TTC&quot;)
+Caught Exception
+setRegister(536): uHAL Exception: No branch found with ID-path &quot;TTC.FEOVFLW_100&quot; from node &quot;TOP&quot; (partial match for node &quot;TTC&quot;)
+
+10-07-26 16:10:15.315112 [140349856840576] ERROR - No branch found with ID-path &quot;TTC.FEOVFLW_100&quot; from node &quot;TOP&quot; (partial match for node &quot;TTC&quot;)
+Caught Exception
+setRegister(536): uHAL Exception: No branch found with ID-path &quot;TTC.FEOVFLW_100&quot; from node &quot;TOP&quot; (partial match for node &quot;TTC&quot;)
+
+GPU thread BOR success!
+Started run 29
+[AMC13100,ERROR] [tcp_thread.cxx:1107:tcp_thread.cxx,ERROR] Error when reading from socket, fd 52. Read 0 bytes vs 8, for 1 times
+[AMC13100,ERROR] [tcp_thread.cxx:1108:tcp_thread.cxx,ERROR] read header, header size [bytes] 4096, header[0] 0x0000000000000000, BODdelimiter 0x4000000000000000, BODmask 0xe000000000000000 Event number 1
+[AMC13100,ERROR] [tcp_thread.cxx:1112:tcp_thread.cxx,ERROR] Error when reading from socket, fd 52. Read 0 bytes vs 8
+[AMC13100,ERROR] [tcp_thread.cxx:1113:tcp_thread.cxx,ERROR] read header, header size [bytes] 4096, header[0] 0x0000000000000000, BODdelimiter 0x4000000000000000, BODmask 0xe000000000000000 Event number 1
+[AMC13100,ERROR] [tcp_thread.cxx:687:tcp_thread.cxx,ERROR] tcp_thread: break the tcp thread loop becuase of a reading error -1
+�`�/Common/Status color&quot; passed to db_create_key_wlocked: invalid unicode UTF-8 encoding����
+[AMC13100,TALK] Warning: DAQ | AMC13100 Read Error. Stop run!
+tcp_thread(801): Start freeing memory
+tcp_thread(803): done header free()
+tcp_thread(805): done amc13info free()
+tcp_thread(807): done data free()
+tcp_thread(809): done tail free()
+index, frontendIndex: 100, 100
+   id, type, enabled: 1, WFD, 1
+   id, type, enabled: 2, WFD, 1
+   id, type, enabled: 3, WFD, 1
+   id, type, enabled: 4, WFD, 0
+   id, type, enabled: 5, WFD, 1
+   id, type, enabled: 6, WFD, 1
+   id, type, enabled: 8, FC7, 1
+   id, type, enabled: 9, WFD, 0
+   id, type, enabled: 10, WFD, 1
+   id, type, enabled: 11, WFD, 1
+   id, type, enabled: 12, WFD, 1
+--&gt; entering setMasterRegister to write 0 to node CBUF.ACQUIRE &lt;--: success
+--&gt; entering setMasterRegister to write 0 to node CBUF.ACQUIRE &lt;--: success
+--&gt; entering setMasterRegister to write 0 to node CBUF.ACQUIRE &lt;--: success
+--&gt; entering setMasterRegister to write 0 to node CBUF.ACQUIRE &lt;--: success
+--&gt; entering setMasterRegister to write 0 to node CBUF.ACQUIRE &lt;--: success
+--&gt; entering setMasterRegister to write 0 to node CBUF.ACQUIRE &lt;--: success
+--&gt; entering setMasterRegister to write 0 to node CBUF.ACQUIRE &lt;--: success
+--&gt; entering setMasterRegister to write 0 to node CBUF.ACQUIRE &lt;--: success
+Run stopped
+</code></pre></div>
+<p>(supposedly these firmware branch ids can be ignored). The problem seems we are not recieving data from the port).</p>
+<p>Below is an AI generated report that hypothesizes the problem is due to firewall setting causing these large packets to be silently dropped:</p>
+<p>AMC13100 Zero-Byte Read — Network Diagnostic</p>
+<p>gm2daq · network diagnostic</p>
+<h1 id="amc13100-reads-zero-bytes-at-run-start-large-packets-on-the-amc13-t1-link-are-being-dropped">AMC13100 reads zero bytes at run start — large packets on the AMC13 T1 link are being dropped</h1>
+<p><strong>Host</strong> trac-daq<br>
+<strong>Run</strong> 29<br>
+<strong>Date</strong> 2026-07-10</p>
+<p>192.168.50.0/24 · ICMP, jumbo (8972B)</p>
+<p>100% loss (direction unconfirmed)</p>
+<p>192.168.50.0/24 · ICMP, standard (1472B)</p>
+<p>0% packet loss</p>
+<p>192.168.100.0/24 · control plane</p>
+<p>reachable, 0% loss</p>
+<h2 id="01-symptom">01 Symptom</h2>
+<h3 id="amc13100-aborts-the-run-immediately-after-bor-succeeds">AMC13100 aborts the run immediately after BOR succeeds</h3>
+<p>All WFD5 boards and the FC7 are started up on begin-of-run. The AMC13100 frontend's TCP read thread then fails on its very first read of event data and stops the run.</p>
+<div class="joplin-editable"><pre class="joplin-source" hidden data-joplin-language="" data-joplin-source-open="```&#10;" data-joplin-source-close="&#10;```">WFD Begin of run success!
+FC7 Begin of run success!
+Retrieve AMC13 status success!
+AMC13 statuses correct!
+TCP thread BOR success!
+Started run 29
+[AMC13100,ERROR] [tcp_thread.cxx:1107] Error when reading from socket, fd 52. Read 0 bytes vs 8, for 1 times
+[AMC13100,ERROR] [tcp_thread.cxx:1112] Error when reading from socket, fd 52. Read 0 bytes vs 8
+[AMC13100,ERROR] [tcp_thread.cxx:687] tcp_thread: break the tcp thread loop becuase of a reading error -1
+[AMC13100,TALK] Warning: DAQ | AMC13100 Read Error. Stop run!</pre><pre class="hljs"><code>WFD Begin of <span class="hljs-built_in">run</span> success!
+FC7 Begin of <span class="hljs-built_in">run</span> success!
+Retrieve AMC13 status success!
+AMC13 statuses correct!
+TCP thread BOR success!
+Started <span class="hljs-built_in">run</span> 29
+[AMC13100,<span class="hljs-built_in">ERROR</span>] [tcp_thread.cxx:1107] <span class="hljs-built_in">Error</span> when reading <span class="hljs-keyword">from</span> socket, fd 52. Read 0 bytes vs 8, <span class="hljs-keyword">for</span> 1 times
+[AMC13100,<span class="hljs-built_in">ERROR</span>] [tcp_thread.cxx:1112] <span class="hljs-built_in">Error</span> when reading <span class="hljs-keyword">from</span> socket, fd 52. Read 0 bytes vs 8
+[AMC13100,<span class="hljs-built_in">ERROR</span>] [tcp_thread.cxx:687] tcp_thread: break the tcp thread loop becuase of a reading <span class="hljs-built_in">error</span> -1
+[AMC13100,TALK] Warning: DAQ | AMC13100 Read Error. Stop run!</code></pre></div>
+<p>The socket <strong>connects successfully</strong> — this is not a refused connection or an unreachable host. The failure happens on the first <code class="inline-code">read()</code> of the data stream itself, once real event bytes are expected to flow.</p>
+<h2 id="02-where-this-socket-points">02 Where this socket points</h2>
+<p>The failing socket is opened by <code class="inline-code">tcp_client_init()</code> in <code class="inline-code">frontends/CaloReadoutAMC13/tcp_thread.cxx</code>, targeting the AMC13 T1's 10GbE SFP DAQ-data output — <strong>not</strong> the IPMI/control network the FC7 and WFD5 boards use.</p>
+<div class="joplin-table-wrapper">
+<table>
+<thead>
+<tr>
+<th>ODB key</th>
+<th>Value</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>/Equipment/AMC13100/…/AMC13 SFP IP Address</td>
+<td>192.168.50.1</td>
+<td>AMC13 T1 event-data output, read by tcp_thread.cxx</td>
+</tr>
+<tr>
+<td>/Equipment/AMC13100/…/AMC13 SFP Port Number</td>
+<td>0x1234 (4660)</td>
+<td>TCP data port</td>
+</tr>
+<tr>
+<td>for comparison — separate subnet, unaffected</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>AMC13 T1 IP (control/IPMI)</td>
+<td>192.168.100.14</td>
+<td>FC7 / WFD5 register access via IPbus/UDP</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="03-corroborating-signal-large-packets-are-dropped-on-19216850024-caveat-below">03 Corroborating signal: large packets are dropped on 192.168.50.0/24 caveat below</h2>
+<p>Both the host NIC (<code class="inline-code">enp2s0f0</code>) and the AMC13 SFP link are configured for a 9000-byte jumbo MTU, which is what bulk event data requires. Standard-size ICMP echoes to the AMC13 T1 pass without issue; anything above ~1500 bytes gets no reply at all, with no ICMP fragmentation-needed message either.</p>
+<p><strong>Important scoping caveat:</strong> <code class="inline-code">ping</code> only shows that a large <em>outbound</em> ICMP echo to 192.168.50.1 and its return reply, taken together, don't complete — it does not by itself prove which direction or which hop drops the packet, and it exercises ICMP, not the TCP data path the AMC13 actually uses to push events. The real fault we need to explain is the AMC13 <em>sending</em> data to the host and the host seeing 0 bytes, i.e. inbound large-segment delivery, which this test does not directly observe. Root access would let us confirm the direction with <code class="inline-code">tcpdump</code> on <code class="inline-code">enp2s0f0</code> during a run (not available in this session — see §07).</p>
+<p>That said, the result is still meaningful: it demonstrates that <em>something</em> on this link fails specifically at packet sizes above the standard 1500-byte MTU, on a link that both endpoints expect to carry jumbo frames. That is consistent with (but not proof of) the AMC13's own outbound event-data segments also being dropped at large sizes.</p>
+<p>$ ip addr show enp2s0f0</p>
+<div class="joplin-editable"><pre class="joplin-source" hidden data-joplin-language="" data-joplin-source-open="```&#10;" data-joplin-source-close="&#10;```">5: enp2s0f0: &lt;BROADCAST,MULTICAST,UP,LOWER_UP&gt; mtu 9000 qdisc mq state UP
+    inet 192.168.50.100/24 brd 192.168.50.255 scope global enp2s0f0</pre><pre class="hljs"><code><span class="hljs-number">5</span>: enp2s0f0: <span class="hljs-variable">&lt;BROADCAST,MULTICAST,UP,LOWER_UP&gt;</span> mtu <span class="hljs-number">9000</span> qdisc mq <span class="hljs-keyword">state</span> UP
+    <span class="hljs-keyword">inet</span> <span class="hljs-number">192.168</span>.<span class="hljs-number">50.100</span>/<span class="hljs-number">24</span> brd <span class="hljs-number">192.168</span>.<span class="hljs-number">50.255</span> scope <span class="hljs-keyword">global</span> enp2s0f0</code></pre></div>
+<p>$ ping -c3 -M do -s 1472 192.168.50.1  # 1500-byte MTU, standard frame</p>
+<div class="joplin-editable"><pre class="joplin-source" hidden data-joplin-language="" data-joplin-source-open="```&#10;" data-joplin-source-close="&#10;```">PING 192.168.50.1 (192.168.50.1) 1472(1500) bytes of data.
+1480 bytes from 192.168.50.1: icmp_seq=1 ttl=64 time=0.139 ms
+1480 bytes from 192.168.50.1: icmp_seq=2 ttl=64 time=0.106 ms
+1480 bytes from 192.168.50.1: icmp_seq=3 ttl=64 time=0.115 ms
+
+--- 192.168.50.1 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss</pre><pre class="hljs"><code>PING 192.168.50.1 (192.168.50.1) 1472(1500) bytes of data.
+1480 bytes <span class="hljs-keyword">from</span> 192.168.50.1: <span class="hljs-attribute">icmp_seq</span>=1 <span class="hljs-attribute">ttl</span>=64 <span class="hljs-attribute">time</span>=0.139 ms
+1480 bytes <span class="hljs-keyword">from</span> 192.168.50.1: <span class="hljs-attribute">icmp_seq</span>=2 <span class="hljs-attribute">ttl</span>=64 <span class="hljs-attribute">time</span>=0.106 ms
+1480 bytes <span class="hljs-keyword">from</span> 192.168.50.1: <span class="hljs-attribute">icmp_seq</span>=3 <span class="hljs-attribute">ttl</span>=64 <span class="hljs-attribute">time</span>=0.115 ms
+
+--- 192.168.50.1<span class="hljs-built_in"> ping </span>statistics ---
+3 packets transmitted, 3 received, 0% packet loss</code></pre></div>
+<p>$ ping -c3 -M do -s 8972 192.168.50.1  # 9000-byte MTU, jumbo frame</p>
+<div class="joplin-editable"><pre class="joplin-source" hidden data-joplin-language="" data-joplin-source-open="```&#10;" data-joplin-source-close="&#10;```">PING 192.168.50.1 (192.168.50.1) 8972(9000) bytes of data.
+
+--- 192.168.50.1 ping statistics ---
+3 packets transmitted, 0 received, 100% packet loss</pre><pre class="hljs"><code>PING <span class="hljs-number">192.168.50.1</span> (<span class="hljs-number">192.168.50.1</span>) <span class="hljs-number">8972(9000</span>) bytes of data.
+
+--- <span class="hljs-number">192.168.50.1</span> ping statistics ---
+<span class="hljs-number">3</span> packets transmitted, <span class="hljs-number">0</span> received, <span class="hljs-number">100</span>% packet loss</code></pre></div>
+<p>$ ping -c3 -M do -s 3972 192.168.50.1  # intermediate size, rules out a fixed 9000 ceiling</p>
+<div class="joplin-editable"><pre class="joplin-source" hidden data-joplin-language="" data-joplin-source-open="```&#10;" data-joplin-source-close="&#10;```">PING 192.168.50.1 (192.168.50.1) 3972(4000) bytes of data.
+
+--- 192.168.50.1 ping statistics ---
+3 packets transmitted, 0 received, 100% packet loss</pre><pre class="hljs"><code>PING <span class="hljs-number">192.168.50.1</span> (<span class="hljs-number">192.168.50.1</span>) <span class="hljs-number">3972(4000</span>) bytes of data.
+
+--- <span class="hljs-number">192.168.50.1</span> ping statistics ---
+<span class="hljs-number">3</span> packets transmitted, <span class="hljs-number">0</span> received, <span class="hljs-number">100</span>% packet loss</code></pre></div>
+<p>The 4000-byte test rules out &quot;only exactly-9000-byte frames fail&quot; — any packet beyond the standard 1500-byte MTU is dropped on this path, not just full jumbo frames.</p>
+<h2 id="04-why-this-looks-like-a-large-packet-problem-rather-than-a-firewall-block">04 Why this looks like a large-packet problem rather than a firewall block</h2>
+<p><strong>A firewall/ACL block</strong> on the TCP port itself would normally show up earlier and louder — <code class="inline-code">ECONNREFUSED</code> at connect time, or a connect-phase timeout, logged by <code class="inline-code">tcp_client_init()</code> as &quot;Cannot connect to AMC13 link.&quot; That is not what happened: BOR completed, &quot;TCP thread BOR success!&quot; was logged, and the session was live.</p>
+<p><strong>A plausible large-packet failure</strong> is consistent with the observed behavior: the TCP three-way handshake and small control exchanges use packets well under 1500 bytes, so they sail through. If the AMC13's outbound event segments (which need full-size jumbo frames) are dropped the same way our large ICMP echoes are, the host would see exactly this — a live connection that goes quiet, with the kernel eventually returning 0 bytes on <code class="inline-code">read()</code> once TCP gives up on the gap. <code class="inline-code">tcp_thread.cxx</code> logs that as a hard read error and aborts the run after a single 100 ms retry. This is our leading hypothesis, not a confirmed mechanism — see the caveat in §03 and the packet capture step in §08.</p>
+<h2 id="05-sequence-of-events-run-29">05 Sequence of events, Run 29</h2>
+<p>16:10:13</p>
+<p>WFD5 boards, FC7, and AMC13 all report <code class="inline-code">Begin of run success</code>. TCP data thread reports <code class="inline-code">BOR success!</code> — connection to 192.168.50.1:4660 is established.</p>
+<p>16:10:15</p>
+<p><code class="inline-code">Started run 29</code> — AMC13 begins pushing event data over the SFP link.</p>
+<p>16:10:15</p>
+<p>First <code class="inline-code">read()</code> on the data socket (fd 52) returns 0 bytes instead of the expected 8-byte header word. Retried once, fails again.</p>
+<p>16:10:15</p>
+<p><code class="inline-code">tcp_thread.cxx:687</code> breaks the read loop; AMC13100 stops the run with <code class="inline-code">Read Error</code>.</p>
+<h2 id="06-separate-secondary-issue-observed">06 Separate, secondary issue observed</h2>
+<p><code class="inline-code">MasterGM2</code> independently logs continuous <code class="inline-code">uHAL</code> UDP timeouts against the FC7 control endpoint (<code class="inline-code">192.168.100.8:50001</code>) for <code class="inline-code">RUN_STATE</code>/<code class="inline-code">TRIG_NUM</code> register reads, throughout run 29. This is on the <strong>separate</strong> 192.168.100.0/24 control/IPMI network, confirmed reachable and loss-free by ICMP in this diagnostic. Triggers still counted (96 received), so this looks like an IPbus/UDP control-plane reliability issue distinct from the jumbo-frame data-path problem above — worth a follow-up but not the cause of the AMC13100 zero-byte reads.</p>
+<p>$ grep -c &quot;UDP receive&quot; .context/master.log</p>
+<div class="joplin-editable"><pre class="joplin-source" hidden data-joplin-language="" data-joplin-source-open="```&#10;" data-joplin-source-close="&#10;```">getRegister(437): uHAL Exception: Timeout (1000 milliseconds) occurred for UDP receive
+from target with URI: ipbusudp-2.0://192.168.100.8:50001   × repeated throughout the run</pre><pre class="hljs"><code><span class="hljs-attribute">getRegister</span>(<span class="hljs-number">437</span>): uHAL Exception: Timeout (<span class="hljs-number">1000</span> milliseconds) occurred for UDP receive
+<span class="hljs-attribute">from</span> target with URI: ipbusudp-<span class="hljs-number">2</span>.<span class="hljs-number">0</span>://<span class="hljs-number">192.168.100.8:50001</span>   × repeated throughout the run</code></pre></div>
+<h2 id="07-what-could-not-be-checked-from-this-host">07 What could not be checked from this host</h2>
+<p>This session does not have root/sudo, so neither local packet-filter state nor a packet capture could be obtained:</p>
+<p>$ sudo firewall-cmd --list-all  /  sudo nft list ruleset</p>
+<div class="joplin-editable"><pre class="joplin-source" hidden data-joplin-language="" data-joplin-source-open="```&#10;" data-joplin-source-close="&#10;```">sudo: a password is required
+nft: Error: cache initialization failed: Operation not permitted (you must be root)</pre><pre class="hljs"><code><span class="hljs-params">sudo:</span> a password is required
+<span class="hljs-params">nft:</span> <span class="hljs-params">Error:</span> cache initialization <span class="hljs-params">failed:</span> Operation not permitted (you must be root)</code></pre></div>
+<p>$ tcpdump -i enp2s0f0 -c1</p>
+<div class="joplin-editable"><pre class="joplin-source" hidden data-joplin-language="" data-joplin-source-open="```&#10;" data-joplin-source-close="&#10;```">tcpdump: enp2s0f0: You don't have permission to capture on that device
+(socket: Operation not permitted)</pre><pre class="hljs"><code>tcpdump: enp2s0f0: You don&#x27;t have permission <span class="hljs-keyword">to</span> capture <span class="hljs-keyword">on</span> <span class="hljs-keyword">that</span> device
+(socket: Operation <span class="hljs-keyword">not</span> permitted)</code></pre></div>
+<p>Without a capture, the ICMP tests in §03 cannot tell us whether it's the host→AMC13 or AMC13→host direction (or a specific hop) that drops large packets, only that large packets on this link don't complete round-trip. Interface error counters on <code class="inline-code">enp2s0f0</code> show 0 RX/TX errors, which argues against a physical-layer or driver problem on the host NIC itself, but doesn't rule out the AMC13's own send path or an intermediate switch port.</p>
+<h2 id="08-suggested-next-steps">08 Suggested next steps</h2>
+<p>→</p>
+<p><strong>Packet-capture a run start on both ends, with root</strong><code class="inline-code">tcpdump -i enp2s0f0 -w run.pcap host 192.168.50.1</code> on trac-daq (needs root — this session couldn't run it) while starting a run, to see directly whether the AMC13's outbound event segments ever leave it, and whether they arrive truncated, retransmitted, or not at all. This resolves the direction/hop question §03 leaves open.</p>
+<p>→</p>
+<p><strong>Check jumbo-frame / MTU 9000 support end-to-end on the AMC13 DAQ-data path</strong>Every hop between trac-daq's <code class="inline-code">enp2s0f0</code> and the AMC13 T1 (switch port(s), any intermediate media converter) must have jumbo frames enabled, not just the two endpoints.</p>
+<p>→</p>
+<p><strong>Inspect local packet filtering with root</strong><code class="inline-code">sudo nft list ruleset</code> / <code class="inline-code">sudo firewall-cmd --list-all</code> on trac-daq for any rule on 192.168.50.0/24 or port 4660 that could fragment or drop oversized segments.</p>
+<p>→</p>
+<p><strong>Check the switch port config for the AMC13 SFP link</strong>Confirm the switch (or direct link, if point-to-point) is set to accept/forward frames at the 9000-byte MTU the endpoints are configured for — a common cause is one hop left at the 1500-byte default after a swap or reconfiguration.</p>
+<p>→</p>
+<p><strong>Follow up separately on the FC7 IPbus/UDP timeouts</strong>192.168.100.8:50001 control-plane reads are unreliable during runs even though ICMP to that subnet is clean — distinct from the issue above, worth its own investigation.</p>
+<p>Raw command log: .artifacts/network_diag_20260710_1629.txt · generated from live commands run on trac-daq, 2026-07-10 16:29 PDT</p>
+<hr>
+<h2 id="10072026-1943">10/07/2026 19:43</h2>
+<p>I think the above report is pretty much a red herring because we have the same problem on a machine we know works (UKy &quot;be&quot; teststand):</p>
+<div class="joplin-editable"><pre class="joplin-source" hidden data-joplin-language="" data-joplin-source-open="```&#10;" data-joplin-source-close="&#10;```">[root@dhcp-10-163-105-238 ~]# ping 192.168.51.1
+PING 192.168.51.1 (192.168.51.1) 56(84) bytes of data.
+64 bytes from 192.168.51.1: icmp_seq=1 ttl=64 time=0.020 ms
+64 bytes from 192.168.51.1: icmp_seq=2 ttl=64 time=0.060 ms
+64 bytes from 192.168.51.1: icmp_seq=3 ttl=64 time=0.078 ms
+64 bytes from 192.168.51.1: icmp_seq=4 ttl=64 time=0.050 ms
+^C
+--- 192.168.51.1 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3094ms
+rtt min/avg/max/mdev = 0.020/0.052/0.078/0.021 ms
+[root@dhcp-10-163-105-238 ~]# ping -c3 -M do -s 1472 192.168.51.1
+PING 192.168.51.1 (192.168.51.1) 1472(1500) bytes of data.
+1480 bytes from 192.168.51.1: icmp_seq=1 ttl=64 time=0.049 ms
+1480 bytes from 192.168.51.1: icmp_seq=2 ttl=64 time=0.060 ms
+1480 bytes from 192.168.51.1: icmp_seq=3 ttl=64 time=0.064 ms
+
+--- 192.168.51.1 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2047ms
+rtt min/avg/max/mdev = 0.049/0.057/0.064/0.006 ms
+[root@dhcp-10-163-105-238 ~]# ping -c3 -M do -s 3972 192.168.51.1
+PING 192.168.51.1 (192.168.51.1) 3972(4000) bytes of data.
+^C
+--- 192.168.51.1 ping statistics ---
+3 packets transmitted, 0 received, 100% packet loss, time 2071ms
+
+[root@dhcp-10-163-105-238 ~]# ping -c3 -M do -s 8972 192.168.51.1
+PING 192.168.51.1 (192.168.51.1) 8972(9000) bytes of data.
+^C
+--- 192.168.51.1 ping statistics ---
+3 packets transmitted, 0 received, 100% packet loss, time 2081ms
+
+[root@dhcp-10-163-105-238 ~]#</pre><pre class="hljs"><code>[root@dhcp-10-163-105-238 ~]# ping 192.168.51.1
+PING 192.168.51.1 (192.168.51.1) 56(84) bytes of data.
+64 bytes from 192.168.51.1: icmp_seq=1 ttl=64 time=0.020 ms
+64 bytes from 192.168.51.1: icmp_seq=2 ttl=64 time=0.060 ms
+64 bytes from 192.168.51.1: icmp_seq=3 ttl=64 time=0.078 ms
+64 bytes from 192.168.51.1: icmp_seq=4 ttl=64 time=0.050 ms
+^C
+--- 192.168.51.1 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3094ms
+rtt min/avg/max/mdev = 0.020/0.052/0.078/0.021 ms
+[root@dhcp-10-163-105-238 ~]# ping -c3 -M do -s 1472 192.168.51.1
+PING 192.168.51.1 (192.168.51.1) 1472(1500) bytes of data.
+1480 bytes from 192.168.51.1: icmp_seq=1 ttl=64 time=0.049 ms
+1480 bytes from 192.168.51.1: icmp_seq=2 ttl=64 time=0.060 ms
+1480 bytes from 192.168.51.1: icmp_seq=3 ttl=64 time=0.064 ms
+
+--- 192.168.51.1 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2047ms
+rtt min/avg/max/mdev = 0.049/0.057/0.064/0.006 ms
+[root@dhcp-10-163-105-238 ~]# ping -c3 -M do -s 3972 192.168.51.1
+PING 192.168.51.1 (192.168.51.1) 3972(4000) bytes of data.
+^C
+--- 192.168.51.1 ping statistics ---
+3 packets transmitted, 0 received, 100% packet loss, time 2071ms
+
+[root@dhcp-10-163-105-238 ~]# ping -c3 -M do -s 8972 192.168.51.1
+PING 192.168.51.1 (192.168.51.1) 8972(9000) bytes of data.
+^C
+--- 192.168.51.1 ping statistics ---
+3 packets transmitted, 0 received, 100% packet loss, time 2081ms
+
+[root@dhcp-10-163-105-238 ~]#</code></pre></div>
+<hr>
+<h2 id="10072026-2020">10/07/2026 20:20</h2>
+<p>After trying to start a new run we get spammed errors like this from the AMC13100 frontend:</p>
+<div class="joplin-editable"><pre class="joplin-source" hidden data-joplin-language="" data-joplin-source-open="```&#10;" data-joplin-source-close="&#10;```">--&gt; entering setChannelRegister to write 1 to node AXI.CHAN0 register 18
+10-07-26 17:19:13.688029 [140156392699456] ERROR - Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4000 (node &quot;TOP.AXI.CHAN0&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x228a033f / 0x228a0037 (transaction 1/1 bytes into IPbus payload)
+Caught Exception
+setChannelRegister(969): uHAL Exception: Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4000 (node &quot;TOP.AXI.CHAN0&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x228a033f / 0x228a0037 (transaction 1/1 bytes into IPbus payload)
+10-07-26 17:19:14.688411 [140156392699456] ERROR - Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4000 (node &quot;TOP.AXI.CHAN0&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+Caught Exception
+setChannelRegister(969): uHAL Exception: Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4000 (node &quot;TOP.AXI.CHAN0&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+--&gt; entering setChannelRegister to write 1 to node AXI.CHAN1 register 18
+10-07-26 17:19:14.688739 [140156392699456] ERROR - Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4002 (node &quot;TOP.AXI.CHAN1&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+Caught Exception
+setChannelRegister(969): uHAL Exception: Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4002 (node &quot;TOP.AXI.CHAN1&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+10-07-26 17:19:15.689196 [140156392699456] ERROR - Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4002 (node &quot;TOP.AXI.CHAN1&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+Caught Exception
+setChannelRegister(969): uHAL Exception: Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4002 (node &quot;TOP.AXI.CHAN1&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+--&gt; entering setChannelRegister to write 1 to node AXI.CHAN2 register 18
+10-07-26 17:19:15.689523 [140156392699456] ERROR - Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4004 (node &quot;TOP.AXI.CHAN2&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+Caught Exception
+setChannelRegister(969): uHAL Exception: Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4004 (node &quot;TOP.AXI.CHAN2&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+10-07-26 17:19:16.689983 [140156392699456] ERROR - Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4004 (node &quot;TOP.AXI.CHAN2&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+Caught Exception
+setChannelRegister(969): uHAL Exception: Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4004 (node &quot;TOP.AXI.CHAN2&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+--&gt; entering setChannelRegister to write 1 to node AXI.CHAN3 register 18
+10-07-26 17:19:16.690309 [140156392699456] ERROR - Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4006 (node &quot;TOP.AXI.CHAN3&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+Caught Exception
+setChannelRegister(969): uHAL Exception: Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4006 (node &quot;TOP.AXI.CHAN3&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+10-07-26 17:19:17.690731 [140156392699456] ERROR - Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4006 (node &quot;TOP.AXI.CHAN3&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+Caught Exception
+setChannelRegister(969): uHAL Exception: Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4006 (node &quot;TOP.AXI.CHAN3&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+--&gt; entering setChannelRegister to write 1 to node AXI.CHAN4 register 18
+10-07-26 17:19:17.691036 [140156392699456] ERROR - Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4008 (node &quot;TOP.AXI.CHAN4&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+Caught Exception
+setChannelRegister(969): uHAL Exception: Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4008 (node &quot;TOP.AXI.CHAN4&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+10-07-26 17:19:18.691382 [140156392699456] ERROR - Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4008 (node &quot;TOP.AXI.CHAN4&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)</pre><pre class="hljs"><code>--&gt; entering setChannelRegister to write 1 to node AXI.CHAN0 register 18
+10-07-26 17:19:13.688029 [140156392699456] ERROR - Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4000 (node &quot;TOP.AXI.CHAN0&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x228a033f / 0x228a0037 (transaction 1/1 bytes into IPbus payload)
+Caught Exception
+setChannelRegister(969): uHAL Exception: Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4000 (node &quot;TOP.AXI.CHAN0&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x228a033f / 0x228a0037 (transaction 1/1 bytes into IPbus payload)
+10-07-26 17:19:14.688411 [140156392699456] ERROR - Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4000 (node &quot;TOP.AXI.CHAN0&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+Caught Exception
+setChannelRegister(969): uHAL Exception: Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4000 (node &quot;TOP.AXI.CHAN0&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+--&gt; entering setChannelRegister to write 1 to node AXI.CHAN1 register 18
+10-07-26 17:19:14.688739 [140156392699456] ERROR - Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4002 (node &quot;TOP.AXI.CHAN1&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+Caught Exception
+setChannelRegister(969): uHAL Exception: Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4002 (node &quot;TOP.AXI.CHAN1&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+10-07-26 17:19:15.689196 [140156392699456] ERROR - Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4002 (node &quot;TOP.AXI.CHAN1&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+Caught Exception
+setChannelRegister(969): uHAL Exception: Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4002 (node &quot;TOP.AXI.CHAN1&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+--&gt; entering setChannelRegister to write 1 to node AXI.CHAN2 register 18
+10-07-26 17:19:15.689523 [140156392699456] ERROR - Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4004 (node &quot;TOP.AXI.CHAN2&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+Caught Exception
+setChannelRegister(969): uHAL Exception: Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4004 (node &quot;TOP.AXI.CHAN2&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+10-07-26 17:19:16.689983 [140156392699456] ERROR - Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4004 (node &quot;TOP.AXI.CHAN2&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+Caught Exception
+setChannelRegister(969): uHAL Exception: Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4004 (node &quot;TOP.AXI.CHAN2&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+--&gt; entering setChannelRegister to write 1 to node AXI.CHAN3 register 18
+10-07-26 17:19:16.690309 [140156392699456] ERROR - Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4006 (node &quot;TOP.AXI.CHAN3&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+Caught Exception
+setChannelRegister(969): uHAL Exception: Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4006 (node &quot;TOP.AXI.CHAN3&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+10-07-26 17:19:17.690731 [140156392699456] ERROR - Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4006 (node &quot;TOP.AXI.CHAN3&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+Caught Exception
+setChannelRegister(969): uHAL Exception: Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4006 (node &quot;TOP.AXI.CHAN3&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+--&gt; entering setChannelRegister to write 1 to node AXI.CHAN4 register 18
+10-07-26 17:19:17.691036 [140156392699456] ERROR - Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4008 (node &quot;TOP.AXI.CHAN4&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+Caught Exception
+setChannelRegister(969): uHAL Exception: Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4008 (node &quot;TOP.AXI.CHAN4&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)
+10-07-26 17:19:18.691382 [140156392699456] ERROR - Bad response code (0x7 = 'bus timeout on write') received for Non-incrementing write at base address 0x4008 (node &quot;TOP.AXI.CHAN4&quot;).  URI: &quot;ipbusudp-2.0://192.168.100.1:50001&quot;. Sent/received headers: 0x2000033f / 0x20000037 (transaction 1/1 bytes into IPbus payload)</code></pre></div>
+<hr>
+</div></div>
+					</body>
+				</html>
+			

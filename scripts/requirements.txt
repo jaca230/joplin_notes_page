@@ -1,5 +1,4 @@
-PyPDF2
-beautifulsoup4
+-r requirements-build.txt
 google-api-python-client
 google-auth-httplib2
 google-auth-oauthlib

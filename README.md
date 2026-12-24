@@ -18,29 +18,33 @@ Vite + React + TypeScript site that surfaces exported Joplin work logs and Googl
   - `build_site_data.py` writes `src/data/content.json` (metadata).
   - `build_search_index.py` writes `src/data/search-index.json` (full-text search).
   - `download_presentations/` fetches Google Slides (`credentials.json`/`token.json` stay local).
-- `docs/` – GitHub Pages output from `npm run build-docs`.
+- `.github/workflows/pages.yml` – builds from the committed resources and publishes `dist/` to GitHub Pages.
 
-## Prerequisites
+## Publishing updates
 
-- Node.js 18+ and Python 3.10+.
-- Install JS deps: `npm install`.
-- Install script deps: `pip install -r scripts/requirements.txt`.
+In **Settings → Pages → Build and deployment**, select **GitHub Actions** as the source once. Each branch push and pull request targeting `main` builds the site. Only pushes to `main` and manual runs on `main` deploy. Use the Actions tab to rerun a deployment.
 
-## Refresh the data (work logs + presentations)
+1. Unpack Joplin exports locally. The repository ignores `.context/`. Copy weekly HTML and any required plugin assets to `public/resources/work_logs/` and linked attachments to `public/resources/_resources/`.
+2. For new decks, run the downloader locally after the setup below. Save Google OAuth desktop client credentials as `scripts/download_presentations/credentials.json`. The first sign-in creates `token.json`. Run `python3 scripts/download_presentations/download_presentations.py` and add `--overwrite` to refresh existing decks.
+3. Commit the files under `public/resources/` and push to `main`. Actions regenerates the metadata and full-text index before building. The workflow needs no Google credentials. Everything in `public/` is published.
 
-1. Export Joplin Work Logs into `public/resources/work_logs/` (their linked files stay in `public/resources/_resources/`).
-2. Configure Google API credentials in `scripts/download_presentations/credentials.json` + `token.json`, then run `python scripts/download_presentations/download_presentations.py` (add `--overwrite` to force refresh).
-3. Rebuild metadata: `python scripts/build_site_data.py` (updates `src/data/content.json`).
-4. Rebuild the search index: `python scripts/build_search_index.py` (updates `src/data/search-index.json`).
-5. Commit `src/data/*.json` so the deployed site stays in sync.
+## Local development
 
-## Run the app locally
+Use Node.js 22 and Python 3.12 to match CI. The full requirements include the optional Google Drive downloader. For a site-only build, use `scripts/requirements-build.txt` instead.
 
-- `npm run dev` – start the Vite dev server (http://localhost:5173 by default; pass `--host`/`--port` if needed).
-- `npm run build` – production build to `dist/`.
-- `npm run build-docs` – production build to `docs/` for GitHub Pages.
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r scripts/requirements.txt
+npm ci
+npm run index
+npm run dev
+```
 
-## Deployment notes
+Run `npm run index` after changing local resources to refresh the development data. Run `npm run build` to regenerate both indexes and build `dist/`, then `npm run preview` to check the production site.
 
-- GitHub Pages serves from `docs/`; the build includes `.nojekyll` so `_resources/` assets load correctly.
-- Publish the contents of `docs/` (from `npm run build-docs`) to the `gh-pages` branch or enable Pages from `/docs` on `main`.
+## Searching the archive
+
+Press `/` to focus search and Escape to clear it. The home page searches all words across filenames, dates, titles, indexed log and slide text, and manual descriptions. Wrap phrases in double quotes to match them exactly. Copy the URL to share the current query, filters, and sort order.
+
+The Manuals page (`#/manuals`) links to external documentation. Edit titles, links, and descriptions in `src/data/archive.ts`. The refresh scripts leave these entries intact.

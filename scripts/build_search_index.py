@@ -97,7 +97,7 @@ def collect_work_log_entries() -> List[SearchEntry]:
     if not WORK_LOGS_DIR.exists():
         return entries
 
-    for html_file in WORK_LOGS_DIR.iterdir():
+    for html_file in sorted(WORK_LOGS_DIR.iterdir()):
         if html_file.suffix.lower() != ".html":
             continue
         try:
@@ -122,7 +122,7 @@ def collect_presentation_entries() -> List[SearchEntry]:
     if not PRESENTATIONS_DIR.exists():
         return entries
 
-    for pdf_file in PRESENTATIONS_DIR.iterdir():
+    for pdf_file in sorted(PRESENTATIONS_DIR.iterdir()):
         if pdf_file.suffix.lower() != ".pdf":
             continue
         text = extract_pdf_text(pdf_file)
